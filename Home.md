@@ -87,7 +87,7 @@ wl.start(['major, minor'], ['devServer'])
 
 ------------
 
-## Всё.
+<h2 id="всё">Всё.</h2>
 
 **-whiteGloom**
 
