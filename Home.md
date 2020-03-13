@@ -6,7 +6,7 @@
 
 <h1 id='шо-ита-ru'>Шо ита? [RU]</h1>
 
-[↓ К навигации](#навигация '↓ К навигации') | **[↑ To languages](#languages '↑ To languages')**
+**[↑ To the top](# '↑ To the top')**
 
 **Webpack-loader** — это плагин для организации работы с [Webpack](https://webpack.js.org/ 'Webpack').
 
@@ -20,7 +20,7 @@
 npm i -D whiteGloom/webpack-loader
 ```
 
-[↑ К навигации](#навигация '↑ К навигации')
+[↑ Наверх](# '↑ Наверх')
 
 ------------
 
@@ -38,7 +38,7 @@ var WebpackLoader = require('webpack-loader').default;
 import WebpackLoader from 'webpack-loader';
 ```
 
-[↑ К навигации](#навигация '↑ К навигации')
+[↑ Наверх](# '↑ Наверх')
 
 ------------
 
@@ -50,7 +50,7 @@ import WebpackLoader from 'webpack-loader';
 new WebpackLoader();
 ```
 
-[↑ К навигации](#навигация '↑ К навигации')
+[↑ Наверх](# '↑ Наверх')
 
 ------------
 
@@ -84,7 +84,7 @@ wl.makeNewConfig('minor', [
 wl.start(['major, minor'], ['devServer'])
 ```
 
-[↑ К навигации](#навигация '↑ К навигации')
+[↑ Наверх](# '↑ Наверх')
 
 ------------
 
