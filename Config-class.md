@@ -1,9 +1,9 @@
 <h1 id='navigation'>Navigation</h1>
 
 * **Navigation**
-* **[Properties](#properties 'Properties')**
+* **Properties**
     * **[config](#config 'config')**
-* **[Methods](#methods 'Methods')**
+* **Methods**
     * **[addToConfig](#addtoconfig 'addToConfig')**
     * **[setConfigDefaults](#setconfigdefaults 'setConfigDefaults')**
     * **[resetConfig](#resetconfig 'resetConfig')**
