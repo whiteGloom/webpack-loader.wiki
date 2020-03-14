@@ -1,42 +1,53 @@
-<h2 id='свойства'>Свойства</h2>
+<h1 id='navigation'>Navigation</h1>
 
-<h3 id='config'>config</h3>
+* **Navigation**
+* **[Properties](#properties 'Properties')**
+    * **[config](#config 'config')**
+* **[Methods](#methods 'Methods')**
+    * **[addToConfig](#addtoconfig 'addToConfig')**
+    * **[setConfigDefaults](#setconfigdefaults 'setConfigDefaults')**
+    * **[resetConfig](#resetconfig 'resetConfig')**
+    * **[resetToDefaults](#resettodefaults 'resetToDefaults')**
 
-Свойство содержит обычный Webpack конфиг.
+<h1 id='properties'>Properties</h1>
 
-**Type:** _object_
+<h2 id='config'>config</h2>
 
-<h2 id='методы'>Методы</h2>
+Contains a simple Webpack config.
 
-<h3 id='addToConfig'>addToConfig</h3>
+**Type:** _object._
 
-Сливает переданные конфиги с свойством `config` <sup>(см. [config](#config 'config'))</sup>.
+<h1 id='methods '>Methods</h1>
+
+<h2 id='addToConfig'>addToConfig</h2>
+
+Merging passed configs into the `config`<sup>(see [config](#config 'config'))</sup> property.
 
 ```
 .addToConfig(configs)
 ```
 
 _Arguments:_
-* **configs** - _type: \[object] || object._ Конфиги для слияния.
+* **configs** - _type: \[object] || object._
 
 ***
 
-<h3 id='setconfigdefaults'>setConfigDefaults</h3>
+<h2 id='setconfigdefaults'>setConfigDefaults</h2>
 
-Заменяет функцию, возвращающую стандартное состояние для свойства `config`<sup>(см. [config](#config 'config'))</sup>.
+Set the function, that returns default state of the `config`<sup>(see [config](#config 'config'))</sup> property.
 
 ```
 .setConfigDefaults(func)
 ```
 
 _Arguments:_
-* **func** - _type: function._ Функция, возвращающая стандартное состояние.
+* **func** - _type: function._
 
 ***
 
-<h3 id='resetconfig'>resetConfig</h3>
+<h2 id='resetconfig'>resetConfig</h2>
 
-Функция, сбрасывающая свойство `config`<sup>(см. [config](#config 'config'))</sup> в стандартное состояние <sup>(см. [setConfigDefaults](#setconfigdefaults 'setConfigDefaults'))</sup>.
+Resets the `config`<sup>(see [config](#config 'config'))</sup> property to its default state<sup>(see [setConfigDefaults](#setconfigdefaults 'setConfigDefaults'))</sup>.
 
 ```
 .resetConfig()
@@ -44,13 +55,13 @@ _Arguments:_
 
 ***
 
-<h3 id='resettodefaults'>resetToDefaults</h3>
+<h2 id='resettodefaults'>resetToDefaults</h2>
 
-Вызывает функции, сбрасывающие свойства в стандартное состояние.
+Calls the functions that reset properties and methods.
 
 ```
 .resetToDefaults()
 ```
 
 _Calls:_
-* **resetConfig** <sup>(см. [resetConfig](#resetconfig 'resetConfig'))</sup>
+* **resetConfig** <sup>(see [resetConfig](#resetconfig 'resetConfig'))</sup>
