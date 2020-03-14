@@ -17,6 +17,8 @@ Contains a simple Webpack config.
 
 **Type:** _object._
 
+**[↑ To navigation](#navigation '↑ To navigation')**
+
 <h1 id='methods '>Methods</h1>
 
 <h2 id='addToConfig'>addToConfig</h2>
@@ -29,6 +31,8 @@ Merging passed configs into the `config`<sup>(see [config](#config 'config'))</s
 
 _Arguments:_
 * **configs** - _type: \[object] || object._
+
+**[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
 
@@ -43,6 +47,8 @@ Set the function, that returns default state of the `config`<sup>(see [config](#
 _Arguments:_
 * **func** - _type: function._
 
+**[↑ To navigation](#navigation '↑ To navigation')**
+
 ***
 
 <h2 id='resetconfig'>resetConfig</h2>
@@ -52,6 +58,8 @@ Resets the `config`<sup>(see [config](#config 'config'))</sup> property to its d
 ```
 .resetConfig()
 ```
+
+**[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
 
@@ -65,3 +73,5 @@ Calls the functions that reset properties and methods.
 
 _Calls:_
 * **resetConfig** <sup>(see [resetConfig](#resetconfig 'resetConfig'))</sup>
+
+**[↑ To navigation](#navigation '↑ To navigation')**
