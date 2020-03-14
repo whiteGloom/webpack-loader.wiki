@@ -1,6 +1,5 @@
 <h1 id='navigation'>Navigation</h1>
 
-* **Navigation**
 * **Properties:**
     * **[config](#config 'config')**
 * **Methods:**
