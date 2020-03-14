@@ -13,7 +13,6 @@
         * **[Import](#import 'Import')**
         * **[Usage](#usage 'Usage')**
     * **[Examples](#examples 'Examples')**
-    * **[End.](#end 'End.')**
 
 <h2 id='short-instruction'>Short instruction</h2>
 
