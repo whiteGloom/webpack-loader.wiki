@@ -9,6 +9,10 @@
     * **[resetConfig](#resetconfig 'resetConfig')**
     * **[resetToDefaults](#resettodefaults 'resetToDefaults')**
 
+<h1 id='description'>Description</h1>
+
+Class that contains the webpack config.
+
 <h1 id='properties'>Properties</h1>
 
 <h2 id='config'>config</h2>
