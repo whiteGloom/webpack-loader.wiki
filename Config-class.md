@@ -11,7 +11,7 @@
 
 <h1 id='description'>Description</h1>
 
-Class that contains the webpack config.
+Class that contains a simple webpack config.
 
 <h1 id='properties'>Properties</h1>
 
