@@ -89,7 +89,3 @@ wl.start(['major, minor'], ['devServer'])
 ```
 
 **[↑ To navigation](#navigation '↑ To navigation')** 
-
-***
-
-<h2 id="end">End. <a href='#navigation'>To navigation ↑</a></h2>
