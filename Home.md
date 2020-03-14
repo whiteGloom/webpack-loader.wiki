@@ -7,7 +7,7 @@
 
 <h1 id='what-is-it-en'>What is it? [EN]</h1>
 
-[↓ To navigation](#navigation-en '↓ To navigation-en') | [↑ To languages](#languages '↑ To languages')
+[↓ To navigation](#navigation-en '↓ To navigation-en') | **[↑ To languages](#languages '↑ To languages')**
 
 **Webpack-loader** — the plugin for organizing work with [Webpack](https://webpack.js.org/ 'Webpack').
 
