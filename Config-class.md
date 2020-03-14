@@ -19,6 +19,8 @@ Contains a simple Webpack config.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
+***
+
 <h1 id='methods '>Methods</h1>
 
 <h2 id='addToConfig'>addToConfig</h2>
