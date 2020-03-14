@@ -13,6 +13,10 @@
 
 Class that contains a simple webpack config.
 
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+***
+
 <h1 id='properties'>Properties</h1>
 
 <h2 id='config'>config</h2>
