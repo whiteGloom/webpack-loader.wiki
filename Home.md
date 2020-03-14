@@ -102,6 +102,8 @@ wl.start(['major, minor'], ['devServer'])
 
 <h2 id="end-en">End.</h2>
 
+**[↑ To navigation](#navigation-en '↑ To navigation')** 
+
 ***
 
 <h1 id='what-is-it-ru'>Шо ита? [RU]</h1>
@@ -200,3 +202,5 @@ wl.start(['major, minor'], ['devServer'])
 ***
 
 <h2 id="end-ru">Всё.</h2>
+
+**[↑ К навигации](#navigation-ru '↑ К навигации')**
