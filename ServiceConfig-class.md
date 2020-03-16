@@ -48,3 +48,21 @@ Contains function that uses as default version of `stop` method <sup>(see [stop]
 May be changed by `setStopDefaults` method <sup>(see [setStopDefaults](#setstopdefaults 'setStopDefaults method'))</sup>.
 
 **Default:** `() => {}`
+
+<h1 id='methods'>Methods</h1>
+
+<h2 id='extended-methods'>Extended methods</h2>
+
+<h3 id='resettodefaults'>resetToDefaults</h3>
+
+Calls the functions that reset properties and methods.
+
+**Extends:** super.resetToDefaults() <sup>(see [resetToDefaults](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#resettodefaults 'resetToDefaults parent method'))</sup>
+
+```
+.resetToDefaults()
+```
+
+_Calls:_
+* **resetStartFunction** <sup>(see [resetStartFunction](#resetstartfunction 'resetStartFunction method'))</sup>
+* **resetStopFunction** <sup>(see [resetStopFunction](#resetstopfunction 'resetStopFunction method'))</sup>
