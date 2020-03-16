@@ -21,7 +21,7 @@
 
 <h1 id='description'>Description</h1>
 
-**Extends: `Config` class<sup>(see [Config class](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config  class'))</sup>.**
+**Extends: `Config` class<sup>(see [Config](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config  class'))</sup>.**
 
 Class that contains service configs, for example, config for Webpack's `Watch`<sup>(see [Watch](https://webpack.js.org/configuration/watch/#watch 'Webpack Watch mode'))</sup> mode.
 
@@ -29,22 +29,22 @@ Class that contains service configs, for example, config for Webpack's `Watch`<s
 
 <h2 id='handler'>handler</h2>
 
-Contains handler (`watching`, for example <sup>(see [watching](https://webpack.js.org/api/node/#watching 'watching'))</sup>) provided by `start`<sup>(see [start](#start 'start function'))</sup> function.
+Contains handler (`Watching`, for example <sup>(see [Watching](https://webpack.js.org/api/node/#watching 'Watching instance'))</sup>) provided by `start`<sup>(see [start](#start 'start method'))</sup> method.
 
 **Default:** `null`
 
 <h2 id='startdefaults'>startDefaults</h2>
 
-Contains function that uses as default version of `stop` method <sup>(see [start](#start 'start'))</sup>.
+Contains function that uses as default version of `stop` method <sup>(see [start](#start 'start method'))</sup>.
 
-May be changed by `setStartDefaults` method <sup>(see [setStartDefaults](#setstartdefaults 'setStartDefaults'))</sup>.
+May be changed by `setStartDefaults` method <sup>(see [setStartDefaults](#setstartdefaults 'setStartDefaults method'))</sup>.
 
 **Default:** `() => {}`
 
 <h2 id='stopdefaults'>stopDefaults</h2>
 
-Contains function that uses as default version of `stop` method <sup>(see [stop](#stop 'stop'))</sup>.
+Contains function that uses as default version of `stop` method <sup>(see [stop](#stop 'stop method'))</sup>.
 
-May be changed by `setStopDefaults` method <sup>(see [setStopDefaults](#setstopdefaults 'setStopDefaults'))</sup>.
+May be changed by `setStopDefaults` method <sup>(see [setStopDefaults](#setstopdefaults 'setStopDefaults method'))</sup>.
 
 **Default:** `() => {}`
