@@ -6,6 +6,7 @@
 * **Methods:**
     * **[addToConfig](#addtoconfig 'addToConfig')**
     * **[setConfigDefaults](#setconfigdefaults 'setConfigDefaults')**
+    * **[getConfigDefaults](#getconfigdefaults 'getConfigDefaults')**
     * **[resetConfig](#resetconfig 'resetConfig')**
     * **[resetToDefaults](#resettodefaults 'resetToDefaults')**
 
@@ -25,6 +26,8 @@ Contains a simple Webpack config.
 
 **Type:** _object._
 
+**Default:** _null_
+
 **[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
@@ -33,7 +36,7 @@ Contains a simple Webpack config.
 
 <h2 id='addToConfig'>addToConfig</h2>
 
-Merging passed configs into the `config`<sup>(see [config](#config 'config'))</sup> property.
+Merging passed configs into the `config` property <sup>(see [config](#config 'config'))</sup>.
 
 ```
 .addToConfig(configs)
@@ -48,7 +51,7 @@ _Arguments:_
 
 <h2 id='setconfigdefaults'>setConfigDefaults</h2>
 
-Set the function, that returns default state of the `config`<sup>(see [config](#config 'config'))</sup> property.
+Set the `getConfigDefaults` method <sup>(see [getConfigDefaults](#getconfigdefaults 'getConfigDefaults method'))</sup>.
 
 ```
 .setConfigDefaults(func)
@@ -61,9 +64,19 @@ _Arguments:_
 
 ***
 
+<h2 id='getconfigdefaults'>getConfigDefaults</h2>
+
+Returns default state for `config` property <sup>(see [config](#config 'config property'))</sup>.
+
+May be changed by `setConfigDefaults` method <sup>(see [setConfigDefaults](#setconfigdefaults 'setConfigDefaults method'))</sup>.
+
+**Default:** `() => ({})`
+
+***
+
 <h2 id='resetconfig'>resetConfig</h2>
 
-Resets the `config`<sup>(see [config](#config 'config'))</sup> property to its default state<sup>(see [setConfigDefaults](#setconfigdefaults 'setConfigDefaults'))</sup>.
+Resets the `config`<sup>(see [config](#config 'config'))</sup> property to its default state<sup>(see [setConfigDefaults](#setconfigdefaults 'setConfigDefaults method'))</sup>.
 
 ```
 .resetConfig()
@@ -82,6 +95,6 @@ Calls the functions that reset properties and methods.
 ```
 
 _Calls:_
-* **resetConfig** <sup>(see [resetConfig](#resetconfig 'resetConfig'))</sup>
+* **resetConfig** <sup>(see [resetConfig](#resetconfig 'resetConfig method'))</sup>
 
 **[↑ To navigation](#navigation '↑ To navigation')**
