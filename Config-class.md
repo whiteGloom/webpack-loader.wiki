@@ -24,9 +24,9 @@ Class that contains a simple webpack config.
 
 Contains a simple Webpack config.
 
-**Type:** _object._
+**Type:** `object`
 
-**Default:** _null_
+**Default:** `null`
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
