@@ -38,6 +38,8 @@ Contains handler (`Watching`, for example <sup>(see [Watching](https://webpack.j
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
+***
+
 <h2 id='startdefaults'>startDefaults</h2>
 
 Contains function that uses as default version of `stop` method <sup>(see [start](#start 'start method'))</sup>.
@@ -47,6 +49,8 @@ May be changed by `setStartDefaults` method <sup>(see [setStartDefaults](#setsta
 **Default:** `() => {}`
 
 **[↑ To navigation](#navigation '↑ To navigation')**
+
+***
 
 <h2 id='stopdefaults'>stopDefaults</h2>
 
