@@ -60,6 +60,8 @@ May be changed by `setStopDefaults` method <sup>(see [setStopDefaults](#setstopd
 
 <h1 id='methods'>Methods</h1>
 
+<h2 id='parent-methods'><a href='https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties' title='Super methods'>Super methods</a></h2>
+
 <h2 id='extended-methods'>Extended methods</h2>
 
 <h3 id='resettodefaults-method'>resetToDefaults</h3>
