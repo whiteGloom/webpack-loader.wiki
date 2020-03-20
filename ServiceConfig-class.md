@@ -192,8 +192,8 @@
 **Arguments:** arguments of this function.
 
 **May be changed by:**
- * **[setStopFunction](#setstopfunction-method 'setStopFunction method')**
- * **[resetStopFunction](#resetstopfunction-method 'resetStopFunction method')**
+ * **[setStartFunction](#setstartfunction-method 'setStartFunction method')**
+ * **[resetStartFunction](#resetstartfunction-method 'resetStartFunction method')**
 
 **Default:** function stored in `startDefaults`<sup>[[§]](#startdefaults-prop 'startDefaults property')</sup> property.
 
@@ -201,7 +201,7 @@
 
 ***
 
-<h3 id='stop-method'>start</h3>
+<h3 id='stop-method'>stop</h3>
 
 **Description:** Runs the function.
 
@@ -218,6 +218,6 @@
  * **[setStopFunction](#setstopfunction-method 'setStopFunction method')**
  * **[resetStopFunction](#resetstopfunction-method 'resetStopFunction method')**
 
-**Default:** function stored in `startDefaults`<sup>[[§]](#startdefaults-prop 'startDefaults property')</sup> property.
+**Default:** function stored in `stopDefaults`<sup>[[§]](#stopdefaults-prop 'stopDefaults property')</sup> property.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
