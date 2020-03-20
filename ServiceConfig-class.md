@@ -221,3 +221,31 @@
 **Default:** function stored in `stopDefaults`<sup>[[§]](#stopdefaults-prop 'stopDefaults property')</sup> property.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
+
+***
+
+<h3 id='resetstartfunction-method'>resetStartFunction</h3>
+
+**Description:** resets the `start`<sup>[[§]](#start-method 'start method')</sup> function to default state<sup>(see [setStartDefaults](#setstartdefaults-method 'setStartDefaults method'))</sup>.
+
+**Usage:**
+
+```
+.resetStartFunction()
+```
+
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+***
+
+<h3 id='resetstopfunction-method'>resetStopFunction</h3>
+
+**Description:** resets the `stop`<sup>[[§]](#stop-method 'stop method')</sup> function to default state<sup>(see [setStopDefaults](#setstopdefaults-method 'setStopDefaults method'))</sup>.
+
+**Usage:**
+
+```
+.resetStartFunction()
+```
+
+**[↑ To navigation](#navigation '↑ To navigation')**
