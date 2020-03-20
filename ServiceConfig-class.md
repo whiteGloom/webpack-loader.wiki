@@ -10,14 +10,15 @@
     * **[Parent methods](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties 'Super methods')**
     * **Extended methods:**
         * **[resetToDefaults](#resettodefaults 'resetToDefaults')**
-    * **[setStartFunction](#setstartfunction 'resetStopFunction')**
-    * **[setStopFunction](#setstopfunction  'resetStopFunction')**
-    * **[setStartDefaults](#setstartdefaults 'resetStopFunction')**
-    * **[setStopDefaults](#setstopdefaults 'resetStopFunction')**
-    * **[start](#start 'start')**
-    * **[stop](#stop 'stop')**
-    * **[resetStartFunction](#resetstartfunction 'resetStopFunction')**
-    * **[resetStopFunction](#resetstopfunction 'resetStopFunction')**
+    * **Own methods:**
+        * **[setStartFunction](#setstartfunction 'resetStopFunction')**
+        * **[setStopFunction](#setstopfunction  'resetStopFunction')**
+        * **[setStartDefaults](#setstartdefaults 'resetStopFunction')**
+        * **[setStopDefaults](#setstopdefaults 'resetStopFunction')**
+        * **[start](#start 'start')**
+        * **[stop](#stop 'stop')**
+        * **[resetStartFunction](#resetstartfunction 'resetStopFunction')**
+        * **[resetStopFunction](#resetstopfunction 'resetStopFunction')**
 
 <h1 id='description'>Description</h1>
 
