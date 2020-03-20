@@ -44,7 +44,7 @@
 
 <h3 id='addToConfig-method'>addToConfig</h2>
 
-**Description:** Merging passed configs into the `config`<sup>[[&#10150;]](#config-prop 'config property')</sup> property.
+**Description:** Merging passed configs into the `config`<sup>[[§]](#config-prop 'config property')</sup> property.
 
 **Usage:**
 
@@ -62,7 +62,7 @@
 
 <h3 id='setconfigdefaults-method'>setConfigDefaults</h2>
 
-**Description:** Set the `getConfigDefaults`<sup>[[&#10150;]](#getconfigdefaults-method 'getConfigDefaults method')</sup> method.
+**Description:** Set the `getConfigDefaults`<sup>[[§]](#getconfigdefaults-method 'getConfigDefaults method')</sup> method.
 
 
 **Usage:**
@@ -80,7 +80,7 @@
 
 <h3 id='getconfigdefaults-method'>getConfigDefaults</h2>
 
-**Description:** Returns default state for `config`<sup>[[&#10150;]](#config-prop 'config property')</sup> property.
+**Description:** Returns default state for `config`<sup>[[§]](#config-prop 'config property')</sup> property.
 
 **Usage:**
 ```
@@ -97,7 +97,7 @@
 
 <h3 id='resetconfig-method'>resetConfig</h2>
 
-**Description:** Resets the `config`<sup>[[&#10150;]](#config-prop 'config property')</sup> property to its default state<sup>(see [setConfigDefaults](#setconfigdefaults 'setConfigDefaults method'))</sup>.
+**Description:** Resets the `config`<sup>[[§]](#config-prop 'config property')</sup> property to its default state<sup>(see [setConfigDefaults](#setconfigdefaults 'setConfigDefaults method'))</sup>.
 
 **Usage:**
 
