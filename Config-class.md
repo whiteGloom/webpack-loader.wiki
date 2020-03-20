@@ -4,11 +4,12 @@
 * **Properties:**
     * **[config](#config 'config')**
 * **Methods:**
-    * **[addToConfig](#addtoconfig 'addToConfig')**
-    * **[setConfigDefaults](#setconfigdefaults 'setConfigDefaults')**
-    * **[getConfigDefaults](#getconfigdefaults 'getConfigDefaults')**
-    * **[resetConfig](#resetconfig 'resetConfig')**
-    * **[resetToDefaults](#resettodefaults 'resetToDefaults')**
+    * **Own methods:**
+        * **[addToConfig](#addtoconfig 'addToConfig')**
+        * **[setConfigDefaults](#setconfigdefaults 'setConfigDefaults')**
+        * **[getConfigDefaults](#getconfigdefaults 'getConfigDefaults')**
+        * **[resetConfig](#resetconfig 'resetConfig')**
+        * **[resetToDefaults](#resettodefaults 'resetToDefaults')**
 
 <h1 id='description'>Description</h1>
 
@@ -34,7 +35,9 @@ Contains a simple Webpack config.
 
 <h1 id='methods '>Methods</h1>
 
-<h2 id='addToConfig'>addToConfig</h2>
+<h2 id='own-methods'>Own methods</h2>
+
+<h3 id='addToConfig'>addToConfig</h2>
 
 Merging passed configs into the `config` property <sup>(see [config](#config 'config'))</sup>.
 
@@ -49,7 +52,7 @@ _Arguments:_
 
 ***
 
-<h2 id='setconfigdefaults'>setConfigDefaults</h2>
+<h3 id='setconfigdefaults'>setConfigDefaults</h2>
 
 Set the `getConfigDefaults` method <sup>(see [getConfigDefaults](#getconfigdefaults 'getConfigDefaults method'))</sup>.
 
@@ -64,7 +67,7 @@ _Arguments:_
 
 ***
 
-<h2 id='getconfigdefaults'>getConfigDefaults</h2>
+<h3 id='getconfigdefaults'>getConfigDefaults</h2>
 
 Returns default state for `config` property <sup>(see [config](#config 'config property'))</sup>.
 
@@ -74,7 +77,7 @@ May be changed by `setConfigDefaults` method <sup>(see [setConfigDefaults](#setc
 
 ***
 
-<h2 id='resetconfig'>resetConfig</h2>
+<h3 id='resetconfig'>resetConfig</h2>
 
 Resets the `config`<sup>(see [config](#config 'config'))</sup> property to its default state<sup>(see [setConfigDefaults](#setconfigdefaults 'setConfigDefaults method'))</sup>.
 
@@ -86,7 +89,7 @@ Resets the `config`<sup>(see [config](#config 'config'))</sup> property to its d
 
 ***
 
-<h2 id='resettodefaults'>resetToDefaults</h2>
+<h3 id='resettodefaults'>resetToDefaults</h2>
 
 Calls the functions that reset properties and methods.
 
