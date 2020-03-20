@@ -3,9 +3,10 @@
 * **[Description](#description 'Description')**
 * **Properties:**
     * **[Parent properties &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#methods 'Parents properties')**
-    * **[handler](#handler-prop 'handler')**
-    * **[startDefaults](#startdefaults-prop 'startDefaults')**
-    * **[stopDefaults](#stopdefaults-prop 'stopDefaults')**
+    * **Own properties:**
+        * **[handler](#handler-prop 'handler')**
+        * **[startDefaults](#startdefaults-prop 'startDefaults')**
+        * **[stopDefaults](#stopdefaults-prop 'stopDefaults')**
 * **Methods:**
     * **[Parent methods &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties 'Parent methods')**
     * **Extended methods:**
@@ -30,7 +31,11 @@
 
 <h1 id='properties'>Properties</h1>
 
-<h2 id='handler-prop'>handler</h2>
+<h2 id='parent-properties'><a href='https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties' title='Parent properties'>Parent properties &#10150;</a></h2>
+
+<h2 id='own-properties'>Own properties</h2>
+
+<h3 id='handler-prop'>handler</h3>
 
 **Description:** Contains handler ([Watching &#10150;](https://webpack.js.org/api/node/#watching 'Watching instance'), for example) provided by `start`<sup>[[§]](#start 'start method')</sup> method.
 
@@ -45,7 +50,7 @@
 
 ***
 
-<h2 id='startdefaults-prop'>startDefaults</h2>
+<h3 id='startdefaults-prop'>startDefaults</h3>
 
 **Description:** Contains function that uses as default version of `stop`<sup>[[§]](#start-method 'start method')</sup> method.
 
@@ -59,7 +64,7 @@
 
 ***
 
-<h2 id='stopdefaults-prop'>stopDefaults</h2>
+<h3 id='stopdefaults-prop'>stopDefaults</h3>
 
 **Description:** Contains function that uses as default version of `stop`<sup>[[§]](#stop-method 'stop method')</sup> method.
 
@@ -73,7 +78,7 @@
 
 <h1 id='methods'>Methods</h1>
 
-<h2 id='parent-methods'><a href='https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties' title='Parent methods'>Parent methods &#10150;</a></h2>
+<h2 id='parent-methods'><a href='https://github.com/whiteGloom/webpack-loader/wiki/Config-class#methods' title='Parent methods'>Parent methods &#10150;</a></h2>
 
 <h2 id='extended-methods'>Extended methods</h2>
 

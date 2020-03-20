@@ -2,7 +2,8 @@
 
 * **[Description](#description 'Description')**
 * **Properties:**
-    * **[config](#config-prop 'config')**
+    * **Own properties:**
+        * **[config](#config-prop 'config')**
 * **Methods:**
     * **Own methods:**
         * **[addToConfig](#addtoconfig-method 'addToConfig')**
@@ -21,7 +22,9 @@
 
 <h1 id='properties'>Properties</h1>
 
-<h2 id='config-prop'>config</h2>
+<h2 id='own-properties'>Own properties</h2>
+
+<h3 id='config-prop'>config</h3>
 
 **Description:** Contains a simple Webpack config.
 
