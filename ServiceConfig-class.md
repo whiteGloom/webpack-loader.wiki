@@ -2,12 +2,12 @@
 
 * **[Description](#description 'Description')**
 * **Properties:**
-    * **[Parent properties](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#methods 'Parents properties')**
+    * **[Parent properties &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#methods 'Parents properties')**
     * **[handler](#handler 'handler')**
     * **[startDefaults](#startdefaults 'startDefaults')**
     * **[stopDefaults](#stopdefaults 'stopDefaults')**
 * **Methods:**
-    * **[Parent methods](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties 'Parent methods')**
+    * **[Parent methods &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties 'Parent methods')**
     * **Extended methods:**
         * **[resetToDefaults](#resettodefaults 'resetToDefaults')**
     * **Own methods:**
@@ -22,9 +22,9 @@
 
 <h1 id='description'>Description</h1>
 
-**Extends: `Config` class<sup>(see [Config](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config  class'))</sup>.**
+**Extends: `Config` class<sup>(see [Config &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config  class'))</sup>.**
 
-Class that contains service configs, for example, config for Webpack's `Watch`<sup>(see [Watch](https://webpack.js.org/configuration/watch/#watch 'Webpack Watch mode'))</sup> mode.
+Class that contains service configs, for example, config for Webpack's `Watch`<sup>(see [Watch &#10150;](https://webpack.js.org/configuration/watch/#watch 'Webpack Watch mode'))</sup> mode.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -32,7 +32,7 @@ Class that contains service configs, for example, config for Webpack's `Watch`<s
 
 <h2 id='handler'>handler</h2>
 
-Contains handler (`Watching`, for example <sup>(see [Watching](https://webpack.js.org/api/node/#watching 'Watching instance'))</sup>) provided by `start`<sup>(see [start](#start 'start method'))</sup> method.
+Contains handler (`Watching`, for example <sup>(see [Watching &#10150;](https://webpack.js.org/api/node/#watching 'Watching instance'))</sup>) provided by `start`<sup>(see [start](#start 'start method'))</sup> method.
 
 **Default:** `null`
 
@@ -64,7 +64,7 @@ May be changed by `setStopDefaults` method <sup>(see [setStopDefaults](#setstopd
 
 <h1 id='methods'>Methods</h1>
 
-<h2 id='parent-methods'><a href='https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties' title='Parent methods'>Parent methods</a></h2>
+<h2 id='parent-methods'><a href='https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties' title='Parent methods'>Parent methods &#10150;</a></h2>
 
 <h2 id='extended-methods'>Extended methods</h2>
 
@@ -72,7 +72,7 @@ May be changed by `setStopDefaults` method <sup>(see [setStopDefaults](#setstopd
 
 Calls the functions that reset properties and methods.
 
-**Extends:** super.resetToDefaults() <sup>(see [resetToDefaults](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#resettodefaults 'resetToDefaults parent method'))</sup>
+**Extends:** super.resetToDefaults() <sup>(see [resetToDefaults &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#resettodefaults 'resetToDefaults parent method'))</sup>
 
 ```
 .resetToDefaults()
