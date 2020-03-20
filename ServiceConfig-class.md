@@ -22,9 +22,9 @@
 
 <h1 id='description'>Description</h1>
 
-**Extends: `Config` class<sup>(see [Config &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config  class'))</sup>.**
+**Description:** Class that contains service configs, for example, config for Webpack's [Watch &#10150;](https://webpack.js.org/configuration/watch/#watch 'Webpack Watch mode') mode.
 
-Class that contains service configs, for example, config for Webpack's `Watch`<sup>(see [Watch &#10150;](https://webpack.js.org/configuration/watch/#watch 'Webpack Watch mode'))</sup> mode.
+**Extends: `Config`<sup>[[§]](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config  class')</sup> class.**
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -32,9 +32,9 @@ Class that contains service configs, for example, config for Webpack's `Watch`<s
 
 <h2 id='handler-prop'>handler</h2>
 
-Contains handler (`Watching`, for example <sup>(see [Watching &#10150;](https://webpack.js.org/api/node/#watching 'Watching instance'))</sup>) provided by `start`<sup>(see [start](#start 'start method'))</sup> method.
+**Description:** Contains handler ([Watching &#10150;](https://webpack.js.org/api/node/#watching 'Watching instance'), for example) provided by `start`<sup>[[§]](#start 'start method')</sup> method.
 
-_May be changed by:_
+**May be changed by:**
 
 * **[start](#start-method 'start method')**
 * **[stop](#stop-method 'stop method')**
@@ -47,9 +47,9 @@ _May be changed by:_
 
 <h2 id='startdefaults-prop'>startDefaults</h2>
 
-Contains function that uses as default version of `stop` method <sup>(see [start](#start-method 'start method'))</sup>.
+**Description:** Contains function that uses as default version of `stop`<sup>[[§]](#start-method 'start method')</sup> method.
 
-_May be changed by:_
+**May be changed by:**
 
 * **[setStartDefaults](#setstartdefaults-method 'setStartDefaults method')**
 
@@ -61,9 +61,9 @@ _May be changed by:_
 
 <h2 id='stopdefaults-prop'>stopDefaults</h2>
 
-Contains function that uses as default version of `stop` method <sup>(see [stop](#stop-method 'stop method'))</sup>.
+**Description:** Contains function that uses as default version of `stop`<sup>[[§]](#stop-method 'stop method')</sup> method.
 
-_May be changed by:_
+**May be changed by:**
 
 * **[setStopDefaults](#setstopdefaults-method 'setStopDefaults method')**
 
@@ -79,7 +79,9 @@ _May be changed by:_
 
 <h3 id='resettodefaults-method'>resetToDefaults</h3>
 
-Calls the functions that reset properties and methods.
+**Description:** Calls the functions that reset properties and methods.
+
+**Usage:**
 
 ```
 .resetToDefaults()
@@ -87,7 +89,7 @@ Calls the functions that reset properties and methods.
 
 **Extends:** super.[resetToDefaults() &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#resettodefaults 'resetToDefaults parent method')
 
-_Calls:_
+**Calls:**
 * **[resetStartFunction](#resetstartfunction-method 'resetStartFunction method')**
 * **[resetStopFunction](#resetstopfunction-method 'resetStopFunction method')**
 
@@ -99,13 +101,15 @@ _Calls:_
 
 <h3 id='setstartfunction-method'>setStartFunction</h3>
 
-Sets the `start` function <sup>(see [start](#start-method 'start method'))</sup>.
+**Description:** Sets the `start`<sup>[[§]](#start-method 'start method')</sup> function.
+
+**Usage:**
 
 ```
 .setStartFunction(func)
 ```
 
-_Arguments:_
+**Arguments:**
 
 * **func** - _type: function._
 
@@ -117,13 +121,15 @@ _Arguments:_
 
 <h3 id='setstopfunction-method'>setStopFunction</h3>
 
-Sets the `stop` function <sup>(see [stop](#stop-method 'stop method'))</sup>.
+**Description:** Sets the `stop`<sup>[[§]](#stop-method 'stop method')</sup> function.
+
+**Usage:**
 
 ```
 .setStopFunction(func)
 ```
 
-_Arguments:_
+**Arguments:**
 
 * **func** - _type: function._
 
@@ -135,13 +141,15 @@ _Arguments:_
 
 <h3 id='setstartdefaults-method'>setStartDefaults</h3>
 
-Sets the default version of `start` function <sup>(see [start](#start-method 'start method'))</sup>.
+**Description:** Sets the default version of `start`<sup>[[§]](#start-method 'start method')</sup> function.
+
+**Usage:**
 
 ```
 .setStartDefaults(func)
 ```
 
-_Arguments:_
+**Arguments:**
 
 * **func** - _type: function._
 
@@ -153,13 +161,15 @@ _Arguments:_
 
 <h3 id='setstopdefaults-method'>setStopDefaults</h3>
 
-Sets the default version of `stop` function <sup>(see [stop](#stop-method 'stop method'))</sup>.
+**Description:** Sets the default version of `stop`<sup>[[§]](#stop-method 'stop method')</sup> function.
+
+**Usage:**
 
 ```
 .setStopDefaults(func)
 ```
 
-_Arguments:_
+**Arguments:**
 
 * **func** - _type: function._
 
@@ -171,19 +181,21 @@ _Arguments:_
 
 <h3 id='start-method'>start</h3>
 
-Runs the `start` function.
+**Description:** Runs the function.
+
+**Usage:**
 
 ```
 .start(...)
 ```
 
-**Arguments:** arguments of `start` function.
+**Arguments:** arguments of this function.
 
-_May be changed by:_
+**May be changed by:**
  * **[setStopFunction](#setstopfunction-method 'setStopFunction method')**
  * **[resetStopFunction](#resetstopfunction-method 'resetStopFunction method')**
 
-**Default:** function stored in `startDefaults` property <sup>(see [startDefaults](#startdefaults-prop 'startDefaults property'))</sup>.
+**Default:** function stored in `startDefaults`<sup>[[§]](#startdefaults-prop 'startDefaults property')</sup> property.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -191,18 +203,21 @@ _May be changed by:_
 
 <h3 id='stop-method'>start</h3>
 
-Runs the `stop` function.
+**Description:** Runs the function.
+
+**Usage:**
 
 ```
 .stop(...)
 ```
 
-**Arguments:** arguments of `stop` function.
+**Arguments:** arguments of this function.
 
-_May be changed by:_
+**May be changed by:**
+
  * **[setStopFunction](#setstopfunction-method 'setStopFunction method')**
  * **[resetStopFunction](#resetstopfunction-method 'resetStopFunction method')**
 
-**Default:** function stored in `startDefaults` property <sup>(see [startDefaults](#startdefaults-prop 'startDefaults property'))</sup>.
+**Default:** function stored in `startDefaults`<sup>[[§]](#startdefaults-prop 'startDefaults property')</sup> property.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
