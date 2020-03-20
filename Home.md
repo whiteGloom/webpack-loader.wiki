@@ -2,7 +2,7 @@
 
 **[↓ To navigation](#navigation '↓ To navigation')**
 
-**Webpack-loader** — the plugin for organizing work with [Webpack](https://webpack.js.org/ 'Webpack').
+**Webpack-loader** — the plugin for organizing work with [Webpack &#10150;](https://webpack.js.org/ 'Webpack').
 
 <h2 id='navigation'>Navigation</h2>
 
