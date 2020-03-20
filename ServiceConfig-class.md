@@ -79,3 +79,5 @@ _Calls:_
 * **resetStopFunction** <sup>(see [resetStopFunction](#resetstopfunction 'resetStopFunction method'))</sup>
 
 **[↑ To navigation](#navigation '↑ To navigation')**
+
+***
