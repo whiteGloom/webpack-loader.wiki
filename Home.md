@@ -1,5 +1,9 @@
 <h1>Wiki is in process.</h1>
 
+***
+
+***
+
 <h1 id='what-is-it'>What is it?</h1>
 
 **[↓ To navigation](#navigation '↓ To navigation')**
