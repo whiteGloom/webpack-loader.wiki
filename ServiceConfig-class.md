@@ -7,7 +7,7 @@
     * **[startDefaults](#startdefaults 'startDefaults')**
     * **[stopDefaults](#stopdefaults 'stopDefaults')**
 * **Methods:**
-    * **[Parent methods](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties 'Super methods')**
+    * **[Parent methods](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties 'Parent methods')**
     * **Extended methods:**
         * **[resetToDefaults](#resettodefaults 'resetToDefaults')**
     * **Own methods:**
@@ -60,7 +60,7 @@ May be changed by `setStopDefaults` method <sup>(see [setStopDefaults](#setstopd
 
 <h1 id='methods'>Methods</h1>
 
-<h2 id='parent-methods'><a href='https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties' title='Super methods'>Super methods</a></h2>
+<h2 id='parent-methods'><a href='https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties' title='Parent methods'>Parent methods</a></h2>
 
 <h2 id='extended-methods'>Extended methods</h2>
 
