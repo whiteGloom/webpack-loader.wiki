@@ -1,0 +1,187 @@
+<h1 id='navigation'>Navigation</h1>
+
+* **[Description](#description 'Description')**
+* **Properties:**
+    * **Own properties:**
+        * **[ids](#ids-prop 'ids')**
+        * **[handlers](#handlers-prop 'handlers')**
+        * **[presets](#presets-prop 'presets')**
+* **Methods:**
+    * **Own methods:**
+        * **[getPreset](#getpreset-method 'getPreset method')**
+* **Reserved IDs:**
+    * **[watchConfigId](#watchconfigid-id 'watchConfigId')**
+    * **[devServerConfigId](#devserverconfigid-id 'devServerConfigId')**
+* **Config presets:**
+    * **Simple presets:**
+        * **[default](#defaults-simple-preset 'default')**
+    * **Service presets:**
+        * **[default](#defaults-serv-preset 'default')**
+        * **[watch](#watch-serv-preset 'watch')**
+        * **[devServer](#devserver-serv-preset 'devServer')**
+
+<h1 id='description'>Description</h1>
+
+**Description:** Contains the default IDs, presets for configs, handlers.
+
+**Type:** `object`
+
+<h1 id='properties'>Properties</h1>
+
+<h2 id='own-properties'>Own properties</h2>
+
+<h3 id='ids-prop'>ids</h3>
+
+**Description:** Contains reserved id<sup>[[§]](#reserved-ids 'Reserved IDs')</sup> for configs.
+
+**Type:** `object`
+
+***
+
+<h3 id='handlers-prop'>handlers</h3>
+
+**Description:** Contains handlers for Webpack logs.
+
+**Type:** `object`
+
+***
+
+<h3 id='presets-prop'>presets</h3>
+
+**Description:** Contains presets for reserved configs.
+
+**Type:** `object`
+
+**Properties:**
+
+* **[simple](#simple-presets 'Simple presets')** - _type: object._ Contains presets for simple configs.
+* **[service](#service-presets 'Service presets')** - _type: object._ Contains presets for service configs.
+
+<h1 id='methods'>Methods</h1>
+
+<h2 id='own-methods'>Own methods</h2>
+
+<h3 id='getpreset-method'>getPreset</h3>
+
+**Description:** Returns preset<sup>[[§]](#config-presets 'Config presets')</sup> for config.
+
+**Usage:**
+
+```
+.getPreset(id, isService)
+```
+
+**Arguments:**
+
+* **id** - _type: string, default: "default"._ Id of searched config.
+* **isService** - _type: bool, default: false._ Is searched config service.
+
+**Returns:** preset<sup>[[§]](#config-presets 'Config presets')</sup>.
+
+<h1 id='reserved-ids'>Reserved IDs</h1>
+
+<h2 id='devserverconfigid-id'>devServerConfigId</h2>
+
+**Value:** "devServer"
+
+***
+
+<h2 id='watchconfigid-id'>watchConfigId</h2>
+
+**Value:** "watch"
+
+<h1 id='config-presets'>Config presets</h1>
+
+<h2 id='simple-presets'>Simple presets</h2>
+
+<h3 id='default-simple-preset'>default</h3>
+
+**Value:**
+
+```
+{
+  configDefaults() {
+    return {
+      mode: 'development',
+      entry: {},
+      output: {},
+      module: {
+        rules: []
+      },
+      plugins: [],
+      optimization: {},
+      resolve: {}
+    };
+  }
+}
+```
+
+<h2 id='service-presets'>Service presets</h2>
+
+<h3 id='default-serv-preset'>default</h3>
+
+**Value:**
+
+```
+{
+  startDefaults() {},
+  stopDefaults() {}
+}
+```
+
+***
+
+<h3 id='watch-serv-preset'>watch</h3>
+
+**Value:**
+
+```
+{
+  startDefaults(configured, options = {}) {
+    const { callback } = options;
+    this.handler = configured.watch(this.config, defaults.handlers.getNativeHandler({
+      processName: defaults.ids.watchConfigId,
+      callback
+    }));
+  },
+  stopDefaults(options = {}) {
+    let { callback } = options;
+    if (typeof callback !== 'function') callback = () => {};
+    this.handler.close(callback);
+    console.log(colors.yellow.underline(`\n${defaults.watchConfigId}: compilation was stopped.\n`));
+    this.handler = null;
+  }
+}
+```
+      
+***
+
+<h3 id='devserver-serv-preset'>devServer</h3>
+
+**Value:**
+
+```
+{
+  startDefaults(configured, options = {}) {
+    const { port = 8080, callback } = options;
+    function devServerHandler(err) {
+      if (!err) {
+        console.log(colors.green.underline(`\nDevServer: opened on http://localhost:${port}\n`));
+      } else {
+        console.error(err);
+        console.log(colors.red.underline('\nDevServer: can not be opened!\n'));
+      }
+      if (typeof callback === 'function') callback(err);
+    }
+    this.handler = new WebpackDevServer(configured, this.config);
+    this.handler.listen(port, '127.0.0.1', devServerHandler);
+  },
+  stopDefaults(options = {}) {
+    let { callback } = options;
+    if (typeof callback !== 'function') callback = () => {};
+    this.handler.close(callback);
+    console.log(colors.yellow.underline(`\n${defaults.devServerConfigId}: compilation was stopped.\n`));
+    this.handler = null;
+  }
+}
+```

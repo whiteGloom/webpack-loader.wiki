@@ -9,7 +9,7 @@
 * **[Description](#description 'Description')**
 * **Properties:**
     * **Own properties:**
-        * **[defaults](#defaults-prop 'defaults')**
+        * **[defaults &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/defaults-object 'defaults')**
         * **[models](#models-prop 'models')**
         * **[configs](#configs-prop 'configs')**
 * **Methods:**
@@ -23,8 +23,6 @@
         * **[removeAllConfigs](#removeallconfigs-method 'removeAllConfigs')**
         * **[start](#start-method 'start')**
         * **[stop](#stop-method 'stop')**
-        * **[getDefaults](#getdefaults-method 'getDefaults')**
-        * **[getModels](#getmodels-method 'getModels')**
 
 <h1>Description</h1>
 
@@ -34,13 +32,9 @@
 
 <h2 id='own-properties'>Own properties</h2>
 
-<h3 id='defaults-prop'>defaults</h3>
+<h3 id='defaults-prop'>[defaults &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/defaults-object 'defaults')</h3>
 
-**Description:**
-
-**Type:**
-
-**[↑ To navigation](#navigation '↑ To navigation')**
+***
 
 <h3 id='models-prop'>models</h3>
 
@@ -49,6 +43,8 @@
 **Type:**
 
 **[↑ To navigation](#navigation '↑ To navigation')**
+
+***
 
 <h3 id='configs-prop'>configs</h3>
 
