@@ -26,15 +26,19 @@
 
 **Type:** `object`
 
+**[↑ To navigation](#navigation '↑ To navigation')**
+
 <h1 id='properties'>Properties</h1>
 
 <h2 id='own-properties'>Own properties</h2>
 
 <h3 id='ids-prop'>ids</h3>
 
-**Description:** Contains reserved id<sup>[[§]](#reserved-ids 'Reserved IDs')</sup> for configs.
+**Description:** Contains reserved IDs<sup>[[§]](#reserved-ids 'Reserved IDs')</sup> for configs.
 
 **Type:** `object`
+
+**[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
 
@@ -43,6 +47,8 @@
 **Description:** Contains handlers for Webpack logs.
 
 **Type:** `object`
+
+**[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
 
@@ -56,6 +62,8 @@
 
 * **[simple](#simple-presets 'Simple presets')** - _type: object._ Contains presets for simple configs.
 * **[service](#service-presets 'Service presets')** - _type: object._ Contains presets for service configs.
+
+**[↑ To navigation](#navigation '↑ To navigation')**
 
 <h1 id='methods'>Methods</h1>
 
@@ -78,17 +86,23 @@
 
 **Returns:** preset<sup>[[§]](#config-presets 'Config presets')</sup>.
 
+**[↑ To navigation](#navigation '↑ To navigation')**
+
 <h1 id='reserved-ids'>Reserved IDs</h1>
 
 <h2 id='devserverconfigid-id'>devServerConfigId</h2>
 
 **Value:** "devServer"
 
+**[↑ To navigation](#navigation '↑ To navigation')**
+
 ***
 
 <h2 id='watchconfigid-id'>watchConfigId</h2>
 
 **Value:** "watch"
+
+**[↑ To navigation](#navigation '↑ To navigation')**
 
 <h1 id='config-presets'>Config presets</h1>
 
@@ -116,6 +130,8 @@
 }
 ```
 
+**[↑ To navigation](#navigation '↑ To navigation')**
+
 <h2 id='service-presets'>Service presets</h2>
 
 <h3 id='default-serv-preset'>default</h3>
@@ -128,6 +144,8 @@
   stopDefaults() {}
 }
 ```
+
+**[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
 
@@ -153,7 +171,9 @@
   }
 }
 ```
-      
+
+**[↑ To navigation](#navigation '↑ To navigation')**
+
 ***
 
 <h3 id='devserver-serv-preset'>devServer</h3>
@@ -185,3 +205,5 @@
   }
 }
 ```
+
+**[↑ To navigation](#navigation '↑ To navigation')**
