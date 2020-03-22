@@ -32,7 +32,7 @@
 
 <h2 id='own-properties'>Own properties</h2>
 
-<h3 id='defaults-prop'>[defaults &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/defaults-object 'defaults')</h3>
+<h3 id='defaults-prop'><a href='https://github.com/whiteGloom/webpack-loader/wiki/defaults-object' title='defaults'>defaults &#10150;</a></h3>
 
 ***
 
