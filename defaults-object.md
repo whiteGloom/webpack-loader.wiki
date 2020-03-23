@@ -81,8 +81,8 @@
 
 **Arguments:**
 
-* **id** - _type: string, default: "default"._ Id of searched config.
-* **isService** - _type: bool, default: false._ Is searched config service.
+* **id** - _type: string, default: "default"._ Id of searched config<sup>(see [Config &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config class'))</sup>.
+* **isService** - _type: bool, default: false._ Is searched config service<sup>(see [ServiceConfig &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/ServiceConfig-class 'ServiceConfig class'))</sup>.
 
 **Returns:** preset<sup>[[§]](#config-presets 'Config presets')</sup>.
 
@@ -110,6 +110,8 @@
 
 <h3 id='default-simple-preset'>default</h3>
 
+**Description:** Default preset for configs<sup>(see [Config &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config class'))</sup>.
+
 **Value:**
 
 ```
@@ -136,6 +138,8 @@
 
 <h3 id='default-serv-preset'>default</h3>
 
+**Description:** Default preset for service configs<sup>(see [ServiceConfig &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/ServiceConfig-class 'ServiceConfig class'))</sup>.
+
 **Value:**
 
 ```
@@ -150,6 +154,8 @@
 ***
 
 <h3 id='watch-serv-preset'>watch</h3>
+
+**Description:** Preset for config, that starts Webpack-dev-server<sup>(see [webpack-watch &#10150;](https://webpack.js.org/configuration/watch/ 'webpack-watch'))</sup>
 
 **Value:**
 
@@ -177,6 +183,8 @@
 ***
 
 <h3 id='devserver-serv-preset'>devServer</h3>
+
+**Description:** Preset for config, that starts Webpack-dev-server<sup>(see [webpack-dev-server &#10150;](https://webpack.js.org/configuration/dev-server/ 'webpack-dev-server'))</sup>
 
 **Value:**
 
