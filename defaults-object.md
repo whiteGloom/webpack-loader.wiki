@@ -81,7 +81,7 @@
 
 **Arguments:**
 
-* **id** - _type: string, default: "default"._ Id of searched config<sup>(see [Config &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config class'))</sup>.
+* **id** - _type: string, default: "default"._ ID of searched config<sup>(see [Config &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config class'))</sup>.
 * **isService** - _type: bool, default: false._ Is searched config service<sup>(see [ServiceConfig &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/ServiceConfig-class 'ServiceConfig class'))</sup>.
 
 **Returns:** preset<sup>[[§]](#config-presets 'Config presets')</sup>.
