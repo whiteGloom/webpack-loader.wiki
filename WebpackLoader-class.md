@@ -9,8 +9,8 @@
 * **[Description](#description 'Description')**
 * **Properties:**
     * **Own properties:**
-        * **[defaults &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/defaults-object 'defaults')**
-        * **[models](#models-prop 'models')**
+        * **[defaults &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/defaults-object 'defaults object')**
+        * **[models &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/models-object 'models object')**
         * **[configs](#configs-prop 'configs')**
 * **Methods:**
     * **Own methods:**
@@ -28,21 +28,17 @@
 
 **Description:** The main part of plugin. Contains configs and logic to work with them.
 
+**Type:** `class`
+
 <h1 id='properties'>Properties</h1>
 
 <h2 id='own-properties'>Own properties</h2>
 
-<h3 id='defaults-prop'><a href='https://github.com/whiteGloom/webpack-loader/wiki/defaults-object' title='defaults'>defaults &#10150;</a></h3>
+<h3 id='defaults-prop'><a href='https://github.com/whiteGloom/webpack-loader/wiki/defaults-object' title='defaults object'>defaults &#10150;</a></h3>
 
 ***
 
-<h3 id='models-prop'>models</h3>
-
-**Description:**
-
-**Type:**
-
-**[↑ To navigation](#navigation '↑ To navigation')**
+<h3 id='models-prop'><a href='https://github.com/whiteGloom/webpack-loader/wiki/models-object' title='models object'>models &#10150;</a></h3>
 
 ***
 

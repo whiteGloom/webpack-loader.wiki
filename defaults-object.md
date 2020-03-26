@@ -2,16 +2,13 @@
 
 * **[Description](#description 'Description')**
 * **Properties:**
-    * **Own properties:**
-        * **[ids](#ids-prop 'ids')**
-        * **[handlers](#handlers-prop 'handlers')**
-        * **[presets](#presets-prop 'presets')**
+    * **[ids](#ids-prop 'ids')**
+    * **[handlers](#handlers-prop 'handlers')**
+    * **[presets](#presets-prop 'presets')**
 * **Handlers:**
-    * **Own handlers:**
-        * **[getNativeHandler](#getnativehandler-handler 'getNativeHandler handler')**
+    * **[getNativeHandler](#getnativehandler-handler 'getNativeHandler handler')**
 * **Methods:**
-    * **Own methods:**
-        * **[getPreset](#getpreset-method 'getPreset method')**
+    * **[getPreset](#getpreset-method 'getPreset method')**
 * **Reserved IDs:**
     * **[watchConfigId](#watchconfigid-id 'watchConfigId')**
     * **[devServerConfigId](#devserverconfigid-id 'devServerConfigId')**
@@ -33,9 +30,7 @@
 
 <h1 id='properties'>Properties</h1>
 
-<h2 id='own-properties'>Own properties</h2>
-
-<h3 id='ids-prop'>ids</h3>
+<h2 id='ids-prop'>ids</h2>
 
 **Description:** Contains reserved IDs<sup>[[§]](#reserved-ids 'Reserved IDs')</sup> for configs.
 
@@ -45,7 +40,7 @@
 
 ***
 
-<h3 id='handlers-prop'>handlers</h3>
+<h2 id='handlers-prop'>handlers</h2>
 
 **Description:** Contains handlers for Webpack logs.
 
@@ -55,7 +50,7 @@
 
 ***
 
-<h3 id='presets-prop'>presets</h3>
+<h2 id='presets-prop'>presets</h2>
 
 **Description:** Contains presets for reserved configs.
 
@@ -70,9 +65,7 @@
 
 <h1 id='handlers'>Handlers</h1>
 
-<h2 id='own-handler'>Own handlers</h1>
-
-<h3 id='getnativehandler-handler'>getNativeHandler</h3>
+<h2 id='getnativehandler-handler'>getNativeHandler</h2>
 
 **Description:** Handler for native Webpack responses.
 
@@ -124,9 +117,7 @@ getNativeHandler(options = {}) {
 
 <h1 id='methods'>Methods</h1>
 
-<h2 id='own-methods'>Own methods</h2>
-
-<h3 id='getpreset-method'>getPreset</h3>
+<h2 id='getpreset-method'>getPreset</h2>
 
 **Description:** Returns preset<sup>[[§]](#config-presets 'Config presets')</sup> for config.
 

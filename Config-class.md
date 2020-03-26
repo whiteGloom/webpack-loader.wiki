@@ -16,6 +16,8 @@
 
 **Description:** Class that contains a simple webpack config.
 
+**Type:** `class`
+
 **[↑ To navigation](#navigation '↑ To navigation')**
 
 ***

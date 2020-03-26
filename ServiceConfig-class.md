@@ -25,6 +25,8 @@
 
 **Description:** Class that contains service configs, for example, config for Webpack's [Watch &#10150;](https://webpack.js.org/configuration/watch/#watch 'Webpack Watch mode') mode.
 
+**Type:** `class`
+
 **Extends: `Config`<sup>[[&#10150;]](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config  class')</sup> class.**
 
 **[↑ To navigation](#navigation '↑ To navigation')**
