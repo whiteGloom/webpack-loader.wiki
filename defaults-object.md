@@ -6,6 +6,9 @@
         * **[ids](#ids-prop 'ids')**
         * **[handlers](#handlers-prop 'handlers')**
         * **[presets](#presets-prop 'presets')**
+* **Handlers:**
+    * **Own handlers:**
+        * **[getNativeHandler](#getnativehandler-handler 'getNativeHandler handler')**
 * **Methods:**
     * **Own methods:**
         * **[getPreset](#getpreset-method 'getPreset method')**
@@ -62,6 +65,60 @@
 
 * **[simple](#simple-presets 'Simple presets')** - _type: object._ Contains presets for simple configs.
 * **[service](#service-presets 'Service presets')** - _type: object._ Contains presets for service configs.
+
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+<h1 id='handlers'>Handlers</h1>
+
+<h2 id='own-handler'>Own handlers</h1>
+
+<h3 id='getnativehandler-handler'>getNativeHandler</h3>
+
+**Description:** Handler for native Webpack responses.
+
+**Type:** `function`
+
+**Value:**
+
+```
+getNativeHandler(options = {}) {
+  const { callback, processName = 'Webpack builder' } = options;
+  return (err, stats) => {
+    let hasErrors = false;
+    let hasWarnings = false;
+
+    if (err) {
+      console.error(err.stack || err);
+      if (err.details) console.error(err.details);
+      hasErrors = true;
+    } else {
+      const info = stats.toJson();
+
+      if (stats.hasWarnings()) {
+        console.warn(info.warnings);
+        hasWarnings = true;
+      }
+      if (stats.hasErrors()) {
+        console.error(info.errors);
+        hasErrors = true;
+      }
+    }
+
+    if (!hasErrors) {
+      if (hasWarnings) {
+        console.log(colors.red.underline(`\n${processName}: compiled with warnings!\n`));
+      } else {
+        console.log(colors.green.underline(`\n${processName}: compiled successfully.\n`));
+      }
+      if (typeof callback === 'function') callback(stats, true);
+    } else {
+      if (hasErrors) console.log(colors.red.underline(`\n${processName}: compilation failed!\n`));
+      if (this.watcher) this.watcher = null;
+      if (typeof callback === 'function') callback(stats, false);
+    }
+  };
+}
+```
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -177,6 +234,10 @@
   }
 }
 ```
+
+**Uses:**
+
+* **[nativeHandler](#getnativehandler-handler 'getNativeHandler method')**
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
