@@ -54,7 +54,7 @@
 
 <h2 id='own-methods'>Own methods</h2>
 
-<h3 id='makenewconfig'>makeNewConfig</h3>
+<h3 id='makenewconfig-method'>makeNewConfig</h3>
 
 **Description:** Creates new config instance.
 
