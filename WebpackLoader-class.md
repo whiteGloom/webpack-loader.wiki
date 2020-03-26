@@ -44,9 +44,9 @@
 
 <h3 id='configs-prop'>configs</h3>
 
-**Description:**
+**Description:** Contains configs, created by makeNewConfig<sup>[[§]](#makenewconfig-method 'makeNewConfig method')</sup> method. 
 
-**Type:**
+**Type:** `object`
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -56,16 +56,21 @@
 
 <h3 id='makenewconfig'>makeNewConfig</h3>
 
-**Description:**
+**Description:** Creates new config instance.
 
 **Usage:**
 
 ```
-.makeNewConfig()
+.makeNewConfig(id, options, serviceOptions)
 ```
 
 **Arguments:**
 
-* **arg** - _type: ._
+* **id** - _type: string._ ID of created config.
+* **options** - _type: object._ Options that will be passed into config constructor.
+* **serviceOptions** - _type: \[string] || object._
+    * **isForced** - _type: bool._
+    * **isSilent** - _type: bool._
+    * **isService** - _type: bool._
 
 **[↑ To navigation](#navigation '↑ To navigation')**
