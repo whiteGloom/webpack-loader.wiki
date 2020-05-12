@@ -24,7 +24,7 @@
 
 **Description:** Contains the default IDs, presets for configs, handlers.
 
-**Type:** `object`
+**Type:** `class`
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
