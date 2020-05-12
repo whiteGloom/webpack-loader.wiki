@@ -2,12 +2,12 @@
 
 * **[Description](#description 'Description')**
 * **Properties:**
-    * **[Parent properties &#10150;](/Config-class#methods 'Parents properties')**
+    * **[Parent properties &#10150;](./Config-class#methods 'Parents properties')**
     * **Own properties:**
         * **[handler](#handler-prop 'handler property')**
         * **[isRunning](#isrunning-prop 'isRunning property')**
 * **Methods:**
-    * **[Parent methods &#10150;](/Config-class#properties 'Parent methods')**
+    * **[Parent methods &#10150;](./Config-class#properties 'Parent methods')**
     * **Extended methods:**
         * **[resetToDefaults](#resettodefaults-method 'resetToDefaults method')**
     * **Own methods:**
@@ -26,7 +26,7 @@
 
 **Type:** `class`
 
-**Extends: `Config`<sup>[[&#10150;]](/Config-class 'Config  class')</sup> class.**
+**Extends: `Config`<sup>[[&#10150;]](./Config-class 'Config  class')</sup> class.**
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -72,7 +72,7 @@
 .resetToDefaults()
 ```
 
-**Extends:** super.[resetToDefaults() &#10150;](/Config-class#resettodefaults 'resetToDefaults parent method')
+**Extends:** super.[resetToDefaults() &#10150;](./Config-class#resettodefaults 'resetToDefaults parent method')
 
 **Calls:**
 * **[resetStartFunction](#resetstartfunction-method 'resetStartFunction method')**
@@ -178,7 +178,7 @@
 
 <h3 id='start-method'>start</h3>
 
-**Description:** Uses in WebpackLoader.[start&#10150;](../WebpackLoader-class#start-method 'start method') method.
+**Description:** Uses in WebpackLoader.[start&#10150;](./WebpackLoader-class#start-method 'start method') method.
 
 **May be changed directly by:**
 
@@ -190,7 +190,7 @@
 
 <h3 id='stop-method'>stop</h3>
 
-**Description:** Uses in WebpackLoader.[stop&#10150;](../WebpackLoader-class#stop-method 'stop method') method.
+**Description:** Uses in WebpackLoader.[stop&#10150;](./WebpackLoader-class#stop-method 'stop method') method.
 
 **May be changed directly by:**
 
