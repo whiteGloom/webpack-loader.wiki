@@ -1,4 +1,4 @@
-* **[Home](/ 'Home')**
+* **[Home](./ 'Home')**
 * **Classes:**
     * **[WebpackLoader](./WebpackLoader-class 'WebpackLoader class')**
     * **[Config](./Config-class 'Config class')**
