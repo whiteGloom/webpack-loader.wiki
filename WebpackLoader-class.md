@@ -15,10 +15,8 @@
 * **Methods:**
     * **Own methods:**
         * **[makeNewConfig](#makenewconfig-method 'makeNewConfig')**
-        * **[addToConfig](#addtoconfig-method 'addToConfig')**
         * **[getConfig](#getconfig-method 'getConfig')**
         * **[getConfigs](#getconfigs-method 'getConfigs')**
-        * **[resetConfig](#resetconfig-method 'resetConfig')**
         * **[removeConfig](#removeconfig-method 'removeConfig')**
         * **[removeAllConfigs](#removeallconfigs-method 'removeAllConfigs')**
         * **[start](#start-method 'start')**
@@ -44,9 +42,13 @@
 
 <h3 id='configs-prop'>configs</h3>
 
-**Description:** Contains configs, created by makeNewConfig<sup>[[§]](#makenewconfig-method 'makeNewConfig method')</sup> method. 
+**Description:** Contains all configs created by makeNewConfig<sup>[[§]](#makenewconfig-method 'makeNewConfig method')</sup> method. 
 
 **Type:** `object`
+
+**Properties:**
+* **simpleConfigs** - _type: object._ Contains simple configs.
+* **serviceConfigs** - _type: object._ Contains service configs.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -69,8 +71,8 @@
 * **id** - _type: string._ ID of created config.
 * **options** - _type: object._ Options that will be passed into config constructor.
 * **serviceOptions** - _type: \[string] || object._
-    * **isForced** - _type: bool._
-    * **isSilent** - _type: bool._
-    * **isService** - _type: bool._
+    * **isForced** - _type: bool._ If `true`, overrides config (no impact if `isService` passed).
+    * **isSilent** - _type: bool._ Disable logs.
+    * **isService** - _type: bool._ Is the created config service.
 
 **[↑ To navigation](#navigation '↑ To navigation')**

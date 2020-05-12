@@ -3,18 +3,17 @@
 * **[Description](#description 'Description')**
 * **Properties:**
     * **Own properties:**
-        * **[config](#config-prop 'config')**
+        * **[config](#config-prop 'config property')**
 * **Methods:**
     * **Own methods:**
-        * **[addToConfig](#addtoconfig-method 'addToConfig')**
-        * **[setConfigDefaults](#setconfigdefaults-method 'setConfigDefaults')**
-        * **[getConfigDefaults](#getconfigdefaults-method 'getConfigDefaults')**
-        * **[resetConfig](#resetconfig-method 'resetConfig')**
-        * **[resetToDefaults](#resettodefaults-method 'resetToDefaults')**
+        * **[addToConfig](#addtoconfig-method 'addToConfig method')**
+        * **[setConfigDefaultsGetter](#setconfigdefaultsgetter-method 'setConfigDefaultsGetter method')**
+        * **[resetConfig](#resetconfig-method 'resetConfig method')**
+        * **[resetToDefaults](#resettodefaults-method 'resetToDefaults method')**
 
 <h1 id='description'>Description</h1>
 
-**Description:** Class that contains a simple webpack config.
+**Description:** Class contains a simple webpack config.
 
 **Type:** `class`
 
@@ -34,11 +33,6 @@
 
 **Default:** `null`
 
-**May be changed by:**
-
-* **[resetConfig](#resetconfig-method 'resetConfig')**
-* **[addToConfig](#addtoconfig-method 'addToConfig')**
-
 **[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
@@ -54,49 +48,37 @@
 **Usage:**
 
 ```
-.addToConfig(configs)
+.addToConfig(options, serviceOptions)
 ```
 
 **Arguments:**
 
-* **configs** - _type: \[object] || object._
+* **options** - _type: object._
+    * **configs** - _type: object[] || object._
+* **serviceOptions** - _type: object=. Default: {}._
+    * **isSilent** - _type: boolean=. Default: false._
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
 
-<h3 id='setconfigdefaults-method'>setConfigDefaults</h2>
+<h3 id='setconfigdefaultsgetter-method'>setConfigDefaultsGetter</h2>
 
-**Description:** Set the `getConfigDefaults`<sup>[[§]](#getconfigdefaults-method 'getConfigDefaults method')</sup> method.
-
+**Description:** Sets the getter for config defaults.
 
 **Usage:**
 
 ```
-.setConfigDefaults(func)
+.setConfigDefaultsGetter(options, serviceOptions)
 ```
 
 **Arguments:**
-* **func** - _type: function._
+* **options** - _type: object._
+    * **configDefaultsGetter** - _type: function._
+* **serviceOptions** - _type: object=. Default: {}._
+    * **isSilent** - _type: boolean=. Default: false._
 
 **[↑ To navigation](#navigation '↑ To navigation')**
-
-***
-
-<h3 id='getconfigdefaults-method'>getConfigDefaults</h2>
-
-**Description:** Returns default state for `config`<sup>[[§]](#config-prop 'config property')</sup> property.
-
-**Usage:**
-```
-.getConfigDefaults()
-```
-
-**Default:** `() => ({})`
-
-**May be changed by:**
-
-* **[setConfigDefaults](#setconfigdefaults-method 'setConfigDefaults method')**
 
 ***
 

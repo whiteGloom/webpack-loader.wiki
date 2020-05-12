@@ -54,10 +54,16 @@ import WebpackLoader from 'webpack-loader';
 
 <h3 id='usage'>Usage</h3>
 
-To create instance of plugin, use commands:
+To create an instance of plugin, use commands:
 
 ```
 new WebpackLoader();
+```
+
+If you had changed defaults, you must init instance (not required by default):
+
+```
+instance.init();
 ```
 
 **[↑ To navigation](#navigation '↑ To navigation')** 
@@ -70,28 +76,34 @@ new WebpackLoader();
 const workspace = process.cwd();
 const wl = new WebpackLoader();
 
-wl.makeNewConfig('major', {
+wl.makeNewConfig({
+  id: 'major',
+  configs: {
   entry: `${workspace}/index.js`,
-  output: {
-    filename: 'production.js',
-    path: `${workspace}/dist/`
+    output: {
+      filename: 'production.js',
+      path: `${workspace}/dist/`
+    }
   }
 });
 
-wl.makeNewConfig('minor', [
-  {
-    entry: `${workspace}/index.js`,
-    output: {
-      filename: 'test.js',
-      path: `${workspace}/tests/` 
-    } 
-  },
-  {
-    entry: `${workspace}/test.js`
-  }
-]);
+wl.makeNewConfig({
+  id: 'minor',
+  configs: [
+    {
+      entry: `${workspace}/index.js`,
+      output: {
+        filename: 'test.js',
+        path: `${workspace}/tests/` 
+      } 
+    },
+    {
+      entry: `${workspace}/test.js`
+    }
+  ]
+});
 
-wl.start(['major, minor'], ['devServer'])
+wl.start({ configs: ['major, minor'], serviceConfigs: ['devServer'] })
 ```
 
 **[↑ To navigation](#navigation '↑ To navigation')** 

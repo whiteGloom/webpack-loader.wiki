@@ -2,38 +2,38 @@
 
 * **[Description](#description 'Description')**
 * **Properties:**
-    * **[Parent properties &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#methods 'Parents properties')**
+    * **[Parent properties &#10150;](/Config-class#methods 'Parents properties')**
     * **Own properties:**
-        * **[handler](#handler-prop 'handler')**
-        * **[startDefaults](#startdefaults-prop 'startDefaults')**
-        * **[stopDefaults](#stopdefaults-prop 'stopDefaults')**
+        * **[handler](#handler-prop 'handler property')**
+        * **[isRunning](#isrunning-prop 'isRunning property')**
 * **Methods:**
-    * **[Parent methods &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties 'Parent methods')**
+    * **[Parent methods &#10150;](/Config-class#properties 'Parent methods')**
     * **Extended methods:**
-        * **[resetToDefaults](#resettodefaults-method 'resetToDefaults')**
+        * **[resetToDefaults](#resettodefaults-method 'resetToDefaults method')**
     * **Own methods:**
-        * **[setStartFunction](#setstartfunction-method 'resetStopFunction')**
-        * **[setStopFunction](#setstopfunction-method  'resetStopFunction')**
-        * **[setStartDefaults](#setstartdefaults-method 'resetStopFunction')**
-        * **[setStopDefaults](#setstopdefaults-method 'resetStopFunction')**
-        * **[start](#start-method 'start')**
-        * **[stop](#stop-method 'stop')**
-        * **[resetStartFunction](#resetstartfunction-method 'resetStopFunction')**
-        * **[resetStopFunction](#resetstopfunction-method 'resetStopFunction')**
+        * **[setStartFunction](#setstartfunction-method 'resetStopFunction method')**
+        * **[setStopFunction](#setstopfunction-method  'resetStopFunction method')**
+        * **[setStartDefaults](#setstartdefaults-method 'resetStopFunction method')**
+        * **[setStopDefaults](#setstopdefaults-method 'resetStopFunction method')**
+        * **[start](#start-method 'start method')**
+        * **[stop](#stop-method 'stop method')**
+        * **[resetStartFunction](#resetstartfunction-method 'resetStopFunction method')**
+        * **[resetStopFunction](#resetstopfunction-method 'resetStopFunction method')**
 
 <h1 id='description'>Description</h1>
 
-**Description:** Class that contains service configs, for example, config for Webpack's [Watch &#10150;](https://webpack.js.org/configuration/watch/#watch 'Webpack Watch mode') mode.
+**Description:** Class contains service configs, for example, config for Webpack's [Watch &#10150;](https://webpack.js.org/configuration/watch/#watch 'Webpack Watch mode') mode.
 
 **Type:** `class`
 
-**Extends: `Config`<sup>[[&#10150;]](https://github.com/whiteGloom/webpack-loader/wiki/Config-class 'Config  class')</sup> class.**
+**Extends: `Config`<sup>[[&#10150;]](/Config-class 'Config  class')</sup> class.**
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
+
 <h1 id='properties'>Properties</h1>
 
-<h2 id='parent-properties'><a href='https://github.com/whiteGloom/webpack-loader/wiki/Config-class#properties' title='Parent properties'>Parent properties &#10150;</a></h2>
+<h2 id='parent-properties'><a href='/Config-class#properties' title='Parent properties'>Parent properties &#10150;</a></h2>
 
 <h2 id='own-properties'>Own properties</h2>
 
@@ -41,46 +41,24 @@
 
 **Description:** Contains handler ([Watching &#10150;](https://webpack.js.org/api/node/#watching 'Watching instance'), for example) provided by `start`<sup>[[§]](#start 'start method')</sup> method.
 
-**May be changed by:**
-
-* **[start](#start-method 'start method')**
-* **[stop](#stop-method 'stop method')**
-
 **Default:** `null`
 
-**[↑ To navigation](#navigation '↑ To navigation')**
-
 ***
 
-<h3 id='startdefaults-prop'>startDefaults</h3>
+<h3 id='isrunning-prop'>isRunning</h3>
 
-**Description:** Contains function that uses as default version of `stop`<sup>[[§]](#start-method 'start method')</sup> method.
+**Description:** Indicates that configs state.
 
-**May be changed by:**
+**Type:** `boolean`
 
-* **[setStartDefaults](#setstartdefaults-method 'setStartDefaults method')**
-
-**Default:** `() => {}`
+**Default:** `false`
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
-***
-
-<h3 id='stopdefaults-prop'>stopDefaults</h3>
-
-**Description:** Contains function that uses as default version of `stop`<sup>[[§]](#stop-method 'stop method')</sup> method.
-
-**May be changed by:**
-
-* **[setStopDefaults](#setstopdefaults-method 'setStopDefaults method')**
-
-**Default:** `() => {}`
-
-**[↑ To navigation](#navigation '↑ To navigation')**
 
 <h1 id='methods'>Methods</h1>
 
-<h2 id='parent-methods'><a href='https://github.com/whiteGloom/webpack-loader/wiki/Config-class#methods' title='Parent methods'>Parent methods &#10150;</a></h2>
+<h2 id='parent-methods'><a href='/Config-class#methods' title='Parent methods'>Parent methods &#10150;</a></h2>
 
 <h2 id='extended-methods'>Extended methods</h2>
 
@@ -94,7 +72,7 @@
 .resetToDefaults()
 ```
 
-**Extends:** super.[resetToDefaults() &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/Config-class#resettodefaults 'resetToDefaults parent method')
+**Extends:** super.[resetToDefaults() &#10150;](/Config-class#resettodefaults 'resetToDefaults parent method')
 
 **Calls:**
 * **[resetStartFunction](#resetstartfunction-method 'resetStartFunction method')**
@@ -113,14 +91,17 @@
 **Usage:**
 
 ```
-.setStartFunction(func)
+.setStartFunction(options, serviceOptions)
 ```
 
 **Arguments:**
 
-* **func** - _type: function._
+* **options** - _type: object._
+    * **startFunction** - _type: function._
+* **serviceOptions** - _type: object=. Default: {}._
+    * **isSilent** - _type: boolean=. Default: false._
 
-**Note:** Passed function will be binded to this class instance.
+**Note:** Passed function will be binded to class instance.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -133,14 +114,17 @@
 **Usage:**
 
 ```
-.setStopFunction(func)
+.setStopFunction(options, serviceOptions)
 ```
 
 **Arguments:**
 
-* **func** - _type: function._
+* **options** - _type: object._
+    * **stopFunction** - _type: function._
+* **serviceOptions** - _type: object=. Default: {}._
+    * **isSilent** - _type: boolean=. Default: false._
 
-**Note:** Passed function will be binded to this class instance.
+**Note:** Passed function will be binded to class instance.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -153,14 +137,17 @@
 **Usage:**
 
 ```
-.setStartDefaults(func)
+.setStartDefaults(options, serviceOptions)
 ```
 
 **Arguments:**
 
-* **func** - _type: function._
+* **options** - _type: object._
+    * **startDefaults** - _type: function._
+* **serviceOptions** - _type: object=. Default: {}._
+    * **isSilent** - _type: boolean. Default: false._
 
-**Note:** Passed function will be binded to this class instance.
+**Note:** Passed function will be binded to class instance.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -173,14 +160,17 @@
 **Usage:**
 
 ```
-.setStopDefaults(func)
+.setStopDefaults(options, serviceOptions)
 ```
 
 **Arguments:**
 
-* **func** - _type: function._
+* **options** - _type: object._
+    * **stopDefaults** - _type: function._
+* **serviceOptions** - _type: object=. Default: {}._
+    * **isSilent** - _type: boolean. Default: false._
 
-**Note:** Passed function will be binded to this class instance.
+**Note:** Passed function will be binded to class instance.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -188,21 +178,11 @@
 
 <h3 id='start-method'>start</h3>
 
-**Description:** Runs the function.
+**Description:** Uses in WebpackLoader.[start&#10150;](/WebpackLoader-class#start-method 'start method') method.
 
-**Usage:**
+**May be changed directly by:**
 
-```
-.start(...)
-```
-
-**Arguments:** arguments of this function.
-
-**May be changed by:**
  * **[setStartFunction](#setstartfunction-method 'setStartFunction method')**
- * **[resetStartFunction](#resetstartfunction-method 'resetStartFunction method')**
-
-**Default:** function stored in `startDefaults`<sup>[[§]](#startdefaults-prop 'startDefaults property')</sup> property.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -210,22 +190,11 @@
 
 <h3 id='stop-method'>stop</h3>
 
-**Description:** Runs the function.
+**Description:** Uses in WebpackLoader.[stop&#10150;](/WebpackLoader-class#stop-method 'stop method') method.
 
-**Usage:**
-
-```
-.stop(...)
-```
-
-**Arguments:** arguments of this function.
-
-**May be changed by:**
+**May be changed directly by:**
 
  * **[setStopFunction](#setstopfunction-method 'setStopFunction method')**
- * **[resetStopFunction](#resetstopfunction-method 'resetStopFunction method')**
-
-**Default:** function stored in `stopDefaults`<sup>[[§]](#stopdefaults-prop 'stopDefaults property')</sup> property.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
