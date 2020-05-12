@@ -178,7 +178,7 @@
 
 <h3 id='start-method'>start</h3>
 
-**Description:** Uses in WebpackLoader.[start&#10150;](/WebpackLoader-class#start-method 'start method') method.
+**Description:** Uses in WebpackLoader.[start&#10150;](../WebpackLoader-class#start-method 'start method') method.
 
 **May be changed directly by:**
 
@@ -190,7 +190,7 @@
 
 <h3 id='stop-method'>stop</h3>
 
-**Description:** Uses in WebpackLoader.[stop&#10150;](/WebpackLoader-class#stop-method 'stop method') method.
+**Description:** Uses in WebpackLoader.[stop&#10150;](../WebpackLoader-class#stop-method 'stop method') method.
 
 **May be changed directly by:**
 
