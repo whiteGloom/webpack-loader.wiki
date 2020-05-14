@@ -7,48 +7,23 @@
 <h1 id='navigation'>Navigation</h1>
 
 * **[Description](#description 'Description')**
-* **Properties:**
-    * **Own properties:**
-        * **[defaults &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/defaults-object 'defaults object')**
-        * **[models &#10150;](https://github.com/whiteGloom/webpack-loader/wiki/models-object 'models object')**
-        * **[configs](#configs-prop 'configs')**
 * **Methods:**
     * **Own methods:**
-        * **[makeNewConfig](#makenewconfig-method 'makeNewConfig')**
-        * **[getConfig](#getconfig-method 'getConfig')**
-        * **[getConfigs](#getconfigs-method 'getConfigs')**
-        * **[removeConfig](#removeconfig-method 'removeConfig')**
-        * **[removeAllConfigs](#removeallconfigs-method 'removeAllConfigs')**
-        * **[start](#start-method 'start')**
-        * **[stop](#stop-method 'stop')**
+        * **[makeNewConfig](#makeNewConfig-method 'makeNewConfig method')**
+        * **[getConfig](#getConfig-method 'getConfig method')**
+        * **[getConfigs](#getConfigs-method 'getConfigs method')**
+        * **[removeConfig](#removeConfig-method 'removeConfig method')**
+        * **[removeConfigs](#removeConfigs-method 'removeConfigs method')**
+        * **[start](#start-method 'start method')**
+        * **[stop](#stop-method 'stop method')**
+        * **[getDefaults](#getDefaults-method 'getDefaults method')**
+        * **[getModel](#getModel-method 'getModel method')**
 
 <h1>Description</h1>
 
 **Description:** The main part of plugin. Contains configs and logic to work with them.
 
 **Type:** `class`
-
-<h1 id='properties'>Properties</h1>
-
-<h2 id='own-properties'>Own properties</h2>
-
-<h3 id='defaults-prop'><a href='https://github.com/whiteGloom/webpack-loader/wiki/defaults-object' title='defaults object'>defaults &#10150;</a></h3>
-
-***
-
-<h3 id='models-prop'><a href='https://github.com/whiteGloom/webpack-loader/wiki/models-object' title='models object'>models &#10150;</a></h3>
-
-***
-
-<h3 id='configs-prop'>configs</h3>
-
-**Description:** Contains all configs created by makeNewConfig<sup>[[§]](#makenewconfig-method 'makeNewConfig method')</sup> method. 
-
-**Type:** `object`
-
-**Properties:**
-* **simpleConfigs** - _type: object._ Contains simple configs.
-* **serviceConfigs** - _type: object._ Contains service configs.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -63,16 +38,18 @@
 **Usage:**
 
 ```
-.makeNewConfig(id, options, serviceOptions)
+.makeNewConfig(options, serviceOptions)
 ```
 
 **Arguments:**
 
-* **id** - _type: string._ ID of created config.
-* **options** - _type: object._ Options that will be passed into config constructor.
-* **serviceOptions** - _type: \[string] || object._
-    * **isForced** - _type: bool._ If `true`, overrides config (no impact if `isService` passed).
-    * **isSilent** - _type: bool._ Disable logs.
-    * **isService** - _type: bool._ Is the created config service.
+* **options** - _type: object._
+    * **id** - _type: string._
+    * **configData** - _type: object=. Default: {}._
+    * **preset** - _type: object=. Default: see [setPreset method &#10150;](./Defaults-class#setPreset-method 'setPreset method')._
+    * **isService** - _type: boolean=. Default: false._
+* **serviceOptions** - _type: object=. Default: {}._
+    * **isForced** - _type: boolean=. Default: false._
+    * **isSilent** - _type: boolean=. Default: false._
 
 **[↑ To navigation](#navigation '↑ To navigation')**
