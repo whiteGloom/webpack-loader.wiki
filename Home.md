@@ -72,29 +72,33 @@ const wl = new WebpackLoader();
 
 wl.makeNewConfig({
   id: 'major',
-  configs: {
-  entry: `${workspace}/index.js`,
-    output: {
-      filename: 'production.js',
-      path: `${workspace}/dist/`
+  configData: {
+    configs: {
+      entry: `${workspace}/index.js`,
+      output: {
+        filename: 'production.js',
+        path: `${workspace}/dist/`
+      }
     }
   }
 });
 
 wl.makeNewConfig({
   id: 'minor',
-  configs: [
-    {
-      entry: `${workspace}/index.js`,
-      output: {
-        filename: 'test.js',
-        path: `${workspace}/tests/` 
-      } 
-    },
-    {
-      entry: `${workspace}/test.js`
-    }
-  ]
+  configData: {
+    configs: [
+      {
+        entry: `${workspace}/index.js`,
+        output: {
+          filename: 'test.js',
+          path: `${workspace}/tests/` 
+        } 
+      },
+      {
+        entry: `${workspace}/test.js`
+      }
+    ]
+  }
 });
 
 wl.start({ configs: ['major, minor'], serviceConfigs: ['devServer'] })
