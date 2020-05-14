@@ -31,7 +31,7 @@
 
 <h2 id='own-methods'>Own methods</h2>
 
-<h3 id='makenewconfig-method'>makeNewConfig</h3>
+<h3 id='makeNewConfig-method'>makeNewConfig</h3>
 
 **Description:** Creates new config instance.
 
@@ -45,11 +45,93 @@
 
 * **options** - _type: object._
     * **id** - _type: string._
-    * **configData** - _type: object=. Default: {}._
     * **preset** - _type: object=. Default: see [setPreset method &#10150;](./Defaults-class#setPreset-method 'setPreset method')._
+    * **configData** - _type: object=. Default: {}._
     * **isService** - _type: boolean=. Default: false._
 * **serviceOptions** - _type: object=. Default: {}._
     * **isForced** - _type: boolean=. Default: false._
     * **isSilent** - _type: boolean=. Default: false._
+    
+**Notes:**
+* If `isForced` true and config with a such id already exists, then overrides config.
+* If `isSilent` true, then mutes console alerts.
+
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+<h3 id='getConfig-method'>getConfig</h3>
+
+**Description:** Returns config.
+
+**Usage:**
+
+```
+.getConfig(options, serviceOptions)
+```
+
+**Arguments:**
+
+* **options** - _type: object._
+    * **id** - _type: string._
+    * **isService** - _type: boolean=. Default: false._
+* **serviceOptions** - _type: object=. Default: {}._
+    * **isSilent** - _type: boolean=. Default: false._
+    
+**Notes:**
+* If `isSilent` true, then mutes console alerts.
+
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+<h3 id='getConfigs-method'>getConfigs</h3>
+
+**Description:** Returns branch with service/simple configs.
+
+**Usage:**
+
+```
+.getConfigs(options)
+```
+
+**Arguments:**
+
+* **options** - _type: object._
+    * **isService** - _type: boolean=. Default: false._
+
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+<h3 id='removeConfig-method'>removeConfig</h3>
+
+**Description:** Removes config.
+
+**Usage:**
+
+```
+.removeConfig(options, serviceOptions)
+```
+
+**Arguments:**
+
+* **options** - _type: object._
+    * **id** - _type: string._
+    * **isService** - _type: boolean=. Default: false._
+* **serviceOptions** - _type: object=. Default: {}._
+    * **isSilent** - _type: boolean=. Default: false._
+    
+**Notes:**
+* If `isSilent` true, then mutes console alerts.
+
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+<h3 id='removeConfigs-method'>removeConfigs</h3>
+
+**Description:** Removes all config.
+
+**Usage:**
+
+```
+.removeConfigs()
+```
+    
+**Notes:**
+* If serviceConfig is running, stops it before removing.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
