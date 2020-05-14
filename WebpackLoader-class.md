@@ -53,10 +53,12 @@
     * **isSilent** - _type: boolean=. Default: false._
     
 **Notes:**
-* If `isForced` true and config with a such id already exists, then overrides config.
-* If `isSilent` true, then mutes console alerts.
+* If `isForced` is true and config with a such id already exists, then overrides config.
+* If `isSilent` is true, then mutes console alerts.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
+
+***
 
 <h3 id='getConfig-method'>getConfig</h3>
 
@@ -77,9 +79,11 @@
     * **isSilent** - _type: boolean=. Default: false._
     
 **Notes:**
-* If `isSilent` true, then mutes console alerts.
+* If `isSilent` is true, then mutes console alerts.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
+
+***
 
 <h3 id='getConfigs-method'>getConfigs</h3>
 
@@ -97,6 +101,8 @@
     * **isService** - _type: boolean=. Default: false._
 
 **[↑ To navigation](#navigation '↑ To navigation')**
+
+***
 
 <h3 id='removeConfig-method'>removeConfig</h3>
 
@@ -117,9 +123,12 @@
     * **isSilent** - _type: boolean=. Default: false._
     
 **Notes:**
-* If `isSilent` true, then mutes console alerts.
+* Stops service config before removing.
+* If `isSilent` is true, then mutes console alerts.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
+
+***
 
 <h3 id='removeConfigs-method'>removeConfigs</h3>
 
@@ -132,6 +141,6 @@
 ```
     
 **Notes:**
-* If serviceConfig is running, stops it before removing.
+* Stops service configs before removing.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
