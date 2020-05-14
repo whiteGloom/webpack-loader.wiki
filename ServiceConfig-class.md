@@ -43,6 +43,8 @@
 
 **Default:** `null`
 
+**[↑ To navigation](#navigation '↑ To navigation')**
+
 ***
 
 <h3 id='isrunning-prop'>isRunning</h3>
