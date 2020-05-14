@@ -75,6 +75,8 @@
 **Notes:**
 * If `isSilent` is true, then mutes console alerts.
 
+**Returns:** [Config](./Config-class 'Config class') or [ServiceConfig](./ServiceConfig-class 'ServiceConfig class') class instance.
+
 **[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
@@ -93,6 +95,8 @@
 
 * **options** - _type: object._
     * **isService** - _type: boolean=. Default: false._
+    
+**Returns:** object.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -189,13 +193,15 @@
 
 <h3 id='getDefaults-method'>getDefaults</h3>
 
-**Description:** Returns [Defaults class](./Defaults-class 'Defaults class') instance.
+**Description:** Returns defaults.
 
 **Usage:**
 
 ```
-.getModels()
+.getDefaults()
 ``` 
+
+**Retruns:** [Defaults class](./Defaults-class 'Defaults class') instance.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
