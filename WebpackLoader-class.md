@@ -1,9 +1,3 @@
-<h1>The page is in process.</h1>
-
-***
-
-***
-
 <h1 id='navigation'>Navigation</h1>
 
 * **[Description](#description 'Description')**
@@ -142,5 +136,85 @@
     
 **Notes:**
 * Stops service configs before removing.
+
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+***
+
+<h3 id='start-method'>start</h3>
+
+**Description:** Starts webpack build.
+
+**Usage:**
+
+```
+.start(options)
+```
+
+**Arguments:**
+* **options** - _type: object._
+    * **configs** - _type: object= || string= || Config= || [ ...(object || string || Config) ]=. Defaults: see notes._
+    * **serviceConfigs** - _type: string= || ServiceConfig= || [ ...(string || ServiceConfig) ]=. Defaults: see notes._
+    * **startOptions** - _type: any._
+    
+**Notes:**
+* If no `serviceConfigs` passed, then run simple Webpack's building.
+* If no `configs` passed, then build all configs.
+* Runs [start method](./ServiceConfig-class#start-method 'start method') with arguments: (prepared Webpack instance with configs <sup>(see [webpack()](https://webpack.js.org/api/node/#webpack 'webpack() node method'))</sup>, `startOptions`). 
+
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+***
+
+<h3 id='stop-method'>stop</h3>
+
+**Description:** Stops Webpack's building.
+
+**Usage:**
+
+```
+.stop(options)
+```
+
+**Arguments:**
+* **options** - _type: object._
+    * **stopOptions** - _type: any._
+    
+**Notes:**
+* Runs [stop method](./ServiceConfig-class#stop-method 'start method') with arguments: (`stopOptions`). 
+
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+***
+
+<h3 id='getDefaults-method'>getDefaults</h3>
+
+**Description:** Returns [Defaults class](./Defaults-class 'Defaults class') instance.
+
+**Usage:**
+
+```
+.getModels()
+``` 
+
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+***
+
+<h3 id='getModel-method'>getModel</h3>
+
+**Description:** Returns config class.
+
+**Usage:**
+
+```
+.getModel(options)
+``` 
+
+**Arguments:**
+* **options** - _type: object._
+    * **isService** - _type: boolean. Default: false._
+
+**Returns:** [Config](./Config-class 'Config class') or [ServiceConfig](./ServiceConfig-class 'ServiceConfig class') class.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
