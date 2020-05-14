@@ -6,10 +6,10 @@
         * **[config](#config-prop 'config property')**
 * **Methods:**
     * **Own methods:**
-        * **[addToConfig](#addtoconfig-method 'addToConfig method')**
-        * **[setConfigDefaultsGetter](#setconfigdefaultsgetter-method 'setConfigDefaultsGetter method')**
-        * **[resetConfig](#resetconfig-method 'resetConfig method')**
-        * **[resetToDefaults](#resettodefaults-method 'resetToDefaults method')**
+        * **[addToConfig](#addToConfig-method 'addToConfig method')**
+        * **[setConfigDefaultsGetter](#setConfigDefaultsGetter-method 'setConfigDefaultsGetter method')**
+        * **[resetConfig](#resetConfig-method 'resetConfig method')**
+        * **[resetToDefaults](#resetToDefaults-method 'resetToDefaults method')**
 
 <h1 id='description'>Description</h1>
 
@@ -62,7 +62,7 @@
 
 ***
 
-<h3 id='setconfigdefaultsgetter-method'>setConfigDefaultsGetter</h2>
+<h3 id='setConfigDefaultsGetter-method'>setConfigDefaultsGetter</h2>
 
 **Description:** Sets the getter for config defaults.
 
@@ -82,7 +82,7 @@
 
 ***
 
-<h3 id='resetconfig-method'>resetConfig</h2>
+<h3 id='resetConfig-method'>resetConfig</h2>
 
 **Description:** Resets the `config`<sup>[[§]](#config-prop 'config property')</sup> property to its default state<sup>(see [setConfigDefaults](#setconfigdefaults 'setConfigDefaults method'))</sup>.
 
@@ -96,7 +96,7 @@
 
 ***
 
-<h3 id='resettodefaults-method'>resetToDefaults</h2>
+<h3 id='resetToDefaults-method'>resetToDefaults</h2>
 
 **Description:** Calls the functions that reset properties and methods.
 
@@ -108,6 +108,6 @@
 
 **Calls:**
 
-* **[resetConfig](#resetconfig-method 'resetConfig method')**
+* **[resetConfig](#resetConfig-method 'resetConfig method')**
 
 **[↑ To navigation](#navigation '↑ To navigation')**

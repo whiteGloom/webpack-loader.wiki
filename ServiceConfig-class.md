@@ -9,16 +9,16 @@
 * **Methods:**
     * **[Parent methods &#10150;](./Config-class#properties 'Parent methods')**
     * **Extended methods:**
-        * **[resetToDefaults](#resettodefaults-method 'resetToDefaults method')**
+        * **[resetToDefaults](#resetToDefaults-method 'resetToDefaults method')**
     * **Own methods:**
-        * **[setStartFunction](#setstartfunction-method 'resetStopFunction method')**
-        * **[setStopFunction](#setstopfunction-method  'resetStopFunction method')**
-        * **[setStartDefaults](#setstartdefaults-method 'resetStopFunction method')**
-        * **[setStopDefaults](#setstopdefaults-method 'resetStopFunction method')**
+        * **[setStartFunction](#setStartFunction-method 'resetStopFunction method')**
+        * **[setStopFunction](#setStopFunction-method  'resetStopFunction method')**
+        * **[setStartDefaults](#setStartDefaults-method 'resetStopFunction method')**
+        * **[setStopDefaults](#setStopDefaults-method 'resetStopFunction method')**
         * **[start](#start-method 'start method')**
         * **[stop](#stop-method 'stop method')**
-        * **[resetStartFunction](#resetstartfunction-method 'resetStopFunction method')**
-        * **[resetStopFunction](#resetstopfunction-method 'resetStopFunction method')**
+        * **[resetStartFunction](#resetStartFunction-method 'resetStopFunction method')**
+        * **[resetStopFunction](#resetStopFunction-method 'resetStopFunction method')**
 
 <h1 id='description'>Description</h1>
 
@@ -62,7 +62,7 @@
 
 <h2 id='extended-methods'>Extended methods</h2>
 
-<h3 id='resettodefaults-method'>resetToDefaults</h3>
+<h3 id='resetToDefaults-method'>resetToDefaults</h3>
 
 **Description:** Calls the functions that reset properties and methods.
 
@@ -75,8 +75,8 @@
 **Extends:** super.[resetToDefaults() &#10150;](./Config-class#resettodefaults 'resetToDefaults parent method')
 
 **Calls:**
-* **[resetStartFunction](#resetstartfunction-method 'resetStartFunction method')**
-* **[resetStopFunction](#resetstopfunction-method 'resetStopFunction method')**
+* **[resetStartFunction](#resetStartFunction-method 'resetStartFunction method')**
+* **[resetStopFunction](#resetStopFunction-method 'resetStopFunction method')**
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -84,7 +84,7 @@
 
 <h2 id='own-methods'>Own methods</h2>
 
-<h3 id='setstartfunction-method'>setStartFunction</h3>
+<h3 id='setStartFunction-method'>setStartFunction</h3>
 
 **Description:** Sets the `start`<sup>[[§]](#start-method 'start method')</sup> function.
 
@@ -107,7 +107,7 @@
 
 ***
 
-<h3 id='setstopfunction-method'>setStopFunction</h3>
+<h3 id='setStopFunction-method'>setStopFunction</h3>
 
 **Description:** Sets the `stop`<sup>[[§]](#stop-method 'stop method')</sup> function.
 
@@ -130,7 +130,7 @@
 
 ***
 
-<h3 id='setstartdefaults-method'>setStartDefaults</h3>
+<h3 id='setStartDefaults-method'>setStartDefaults</h3>
 
 **Description:** Sets the default version of `start`<sup>[[§]](#start-method 'start method')</sup> function.
 
@@ -153,7 +153,7 @@
 
 ***
 
-<h3 id='setstopdefaults-method'>setStopDefaults</h3>
+<h3 id='setStopDefaults-method'>setStopDefaults</h3>
 
 **Description:** Sets the default version of `stop`<sup>[[§]](#stop-method 'stop method')</sup> function.
 
@@ -182,7 +182,7 @@
 
 **May be changed directly by:**
 
- * **[setStartFunction](#setstartfunction-method 'setStartFunction method')**
+ * **[setStartFunction](#setStartFunction-method 'setStartFunction method')**
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -194,15 +194,15 @@
 
 **May be changed directly by:**
 
- * **[setStopFunction](#setstopfunction-method 'setStopFunction method')**
+ * **[setStopFunction](#setStopFunction-method 'setStopFunction method')**
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
 
-<h3 id='resetstartfunction-method'>resetStartFunction</h3>
+<h3 id='resetStartFunction-method'>resetStartFunction</h3>
 
-**Description:** resets the `start`<sup>[[§]](#start-method 'start method')</sup> function to default state<sup>(see [setStartDefaults](#setstartdefaults-method 'setStartDefaults method'))</sup>.
+**Description:** resets the `start`<sup>[[§]](#start-method 'start method')</sup> function to default state<sup>(see [setStartDefaults](#setStartDefaults-method 'setStartDefaults method'))</sup>.
 
 **Usage:**
 
@@ -214,9 +214,9 @@
 
 ***
 
-<h3 id='resetstopfunction-method'>resetStopFunction</h3>
+<h3 id='resetStopFunction-method'>resetStopFunction</h3>
 
-**Description:** resets the `stop`<sup>[[§]](#stop-method 'stop method')</sup> function to default state<sup>(see [setStopDefaults](#setstopdefaults-method 'setStopDefaults method'))</sup>.
+**Description:** resets the `stop`<sup>[[§]](#stop-method 'stop method')</sup> function to default state<sup>(see [setStopDefaults](#setStopDefaults-method 'setStopDefaults method'))</sup>.
 
 **Usage:**
 

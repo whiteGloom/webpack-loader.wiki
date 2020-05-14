@@ -60,12 +60,6 @@ To create an instance of plugin, use commands:
 new WebpackLoader();
 ```
 
-If you had changed defaults, you must init instance (not required by default):
-
-```
-instance.init();
-```
-
 **[↑ To navigation](#navigation '↑ To navigation')** 
 
 ***
