@@ -26,7 +26,7 @@
 
 **Type:** `class`
 
-**Extends: `Config`<sup>[[&#10150;]](./Config-class 'Config  class')</sup> class.**
+**Extends: [Config class &#10150;](./Config-class 'Config  class')**
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -39,7 +39,7 @@
 
 <h3 id='handler-prop'>handler</h3>
 
-**Description:** Contains handler ([Watching &#10150;](https://webpack.js.org/api/node/#watching 'Watching instance'), for example) provided by `start`<sup>[[§]](#start 'start method')</sup> method.
+**Description:** Contains a handler ([Watching &#10150;](https://webpack.js.org/api/node/#watching 'Watching instance'), for example) provided by [start method](#start 'start method').
 
 **Default:** `null`
 
@@ -74,11 +74,11 @@
 .resetToDefaults()
 ```
 
-**Extends:** super.[resetToDefaults() &#10150;](./Config-class#resettodefaults 'resetToDefaults parent method')
+**Extends:** super.[resetToDefaults() method &#10150;](./Config-class#resettodefaults 'resetToDefaults parent method')
 
 **Calls:**
-* **[resetStartFunction](#resetStartFunction-method 'resetStartFunction method')**
-* **[resetStopFunction](#resetStopFunction-method 'resetStopFunction method')**
+* **[resetStartFunction method](#resetStartFunction-method 'resetStartFunction method')**
+* **[resetStopFunction method](#resetStopFunction-method 'resetStopFunction method')**
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -88,7 +88,7 @@
 
 <h3 id='setStartFunction-method'>setStartFunction</h3>
 
-**Description:** Sets the `start`<sup>[[§]](#start-method 'start method')</sup> function.
+**Description:** Sets the [start method](#start-method 'start method').
 
 **Usage:**
 
@@ -103,7 +103,8 @@
 * **serviceOptions** - _type: object=. Default: {}._
     * **isSilent** - _type: boolean=. Default: false._
 
-**Note:** Passed function will be binded to class instance.
+**Notes:**
+* Passed function will be binded to class instance.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -111,7 +112,7 @@
 
 <h3 id='setStopFunction-method'>setStopFunction</h3>
 
-**Description:** Sets the `stop`<sup>[[§]](#stop-method 'stop method')</sup> function.
+**Description:** Sets the [stop method](#stop-method 'stop method').
 
 **Usage:**
 
@@ -126,7 +127,8 @@
 * **serviceOptions** - _type: object=. Default: {}._
     * **isSilent** - _type: boolean=. Default: false._
 
-**Note:** Passed function will be binded to class instance.
+**Notes:**
+* Passed function will be binded to class instance.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -134,7 +136,7 @@
 
 <h3 id='setStartDefaults-method'>setStartDefaults</h3>
 
-**Description:** Sets the default version of `start`<sup>[[§]](#start-method 'start method')</sup> function.
+**Description:** Sets the default version of [start method](#start-method 'start method').
 
 **Usage:**
 
@@ -149,7 +151,8 @@
 * **serviceOptions** - _type: object=. Default: {}._
     * **isSilent** - _type: boolean. Default: false._
 
-**Note:** Passed function will be binded to class instance.
+**Notes:**
+* Passed function will be binded to class instance.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -157,7 +160,7 @@
 
 <h3 id='setStopDefaults-method'>setStopDefaults</h3>
 
-**Description:** Sets the default version of `stop`<sup>[[§]](#stop-method 'stop method')</sup> function.
+**Description:** Sets the default version of [stop method](#stop-method 'stop method').
 
 **Usage:**
 
@@ -172,7 +175,8 @@
 * **serviceOptions** - _type: object=. Default: {}._
     * **isSilent** - _type: boolean. Default: false._
 
-**Note:** Passed function will be binded to class instance.
+**Notes:**
+* Passed function will be binded to class instance.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -180,11 +184,13 @@
 
 <h3 id='start-method'>start</h3>
 
-**Description:** Uses in WebpackLoader.[start&#10150;](./WebpackLoader-class#start-method 'start method') method.
+**Description:** Start function of the config.
 
 **May be changed directly by:**
-
- * **[setStartFunction](#setStartFunction-method 'setStartFunction method')**
+* **[setStartFunction](#setStartFunction-method 'setStartFunction method')**
+ 
+ **Notes:**
+* Used in WebpackLoader.[start method &#10150;](./WebpackLoader-class#start-method 'start method').
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -192,11 +198,13 @@
 
 <h3 id='stop-method'>stop</h3>
 
-**Description:** Uses in WebpackLoader.[stop&#10150;](./WebpackLoader-class#stop-method 'stop method') method.
+**Description:** Stop function of the config.
 
 **May be changed directly by:**
-
- * **[setStopFunction](#setStopFunction-method 'setStopFunction method')**
+* **[setStopFunction](#setStopFunction-method 'setStopFunction method')**
+ 
+**Notes:**
+* Used in WebpackLoader.[stop method &#10150;](./WebpackLoader-class#stop-method 'stop method')
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
@@ -204,7 +212,7 @@
 
 <h3 id='resetStartFunction-method'>resetStartFunction</h3>
 
-**Description:** resets the `start`<sup>[[§]](#start-method 'start method')</sup> function to default state<sup>(see [setStartDefaults](#setStartDefaults-method 'setStartDefaults method'))</sup>.
+**Description:** resets the [start method](#start-method 'start method') to default state<sup>(see [setStartDefaults](#setStartDefaults-method 'setStartDefaults method'))</sup>.
 
 **Usage:**
 
@@ -218,7 +226,7 @@
 
 <h3 id='resetStopFunction-method'>resetStopFunction</h3>
 
-**Description:** resets the `stop`<sup>[[§]](#stop-method 'stop method')</sup> function to default state<sup>(see [setStopDefaults](#setStopDefaults-method 'setStopDefaults method'))</sup>.
+**Description:** resets the [stop method](#stop-method 'stop method') to default state<sup>(see [setStopDefaults](#setStopDefaults-method 'setStopDefaults method'))</sup>.
 
 **Usage:**
 

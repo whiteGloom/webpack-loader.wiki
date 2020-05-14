@@ -43,7 +43,7 @@
 
 <h3 id='addToConfig-method'>addToConfig</h2>
 
-**Description:** Merging passed configs into the `config`<sup>[[§]](#config-prop 'config property')</sup> property.
+**Description:** Merging passed configs into the [config property](#config-prop 'config property').
 
 **Usage:**
 
@@ -84,7 +84,7 @@
 
 <h3 id='resetConfig-method'>resetConfig</h2>
 
-**Description:** Resets the `config`<sup>[[§]](#config-prop 'config property')</sup> property to its default state<sup>(see [setConfigDefaults](#setconfigdefaults 'setConfigDefaults method'))</sup>.
+**Description:** Resets the [config property](#config-prop 'config property') to its default state<sup>(see [setConfigDefaults](#setconfigdefaults 'setConfigDefaults method'))</sup>.
 
 **Usage:**
 
