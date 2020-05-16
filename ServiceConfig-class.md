@@ -28,6 +28,13 @@
 
 **Extends: [Config class &#10150;](./Config-class 'Config  class')**
 
+**Arguments:**
+* **options** - _type: object=. Default: {}._
+    * **startDefaultsGetter** - _type: function=._
+    * **stopDefaultsGetter** - _type: function=._
+    * **startFunction** - _type: function=._
+    * **stopFunction** - _type: function=._
+
 **[↑ To navigation](#navigation '↑ To navigation')**
 
 

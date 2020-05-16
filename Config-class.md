@@ -17,6 +17,11 @@
 
 **Type:** `class`
 
+**Arguments:**
+* **options** - _type: object=. Default: {}._
+    * **configDefaultsGetter** - _type: function=._
+    * **configs** - _type: object config= || [object config]=._
+
 **[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
