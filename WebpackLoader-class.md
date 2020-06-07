@@ -11,7 +11,8 @@
         * **[start](#start-method 'start method')**
         * **[stop](#stop-method 'stop method')**
         * **[getDefaults](#getDefaults-method 'getDefaults method')**
-        * **[getModel](#getModel-method 'getModel method')**
+        * **[getSimpleConfigModel](#getSimpleConfigModel-method 'getSimpleConfigModel method')**
+        * **[getServiceConfigModel](#getServiceConfigModel-method 'getServiceConfigModel method')**
 
 <h1>Description</h1>
 
@@ -201,26 +202,38 @@
 .getDefaults()
 ``` 
 
-**Retruns:** [Defaults class](./Defaults-class 'Defaults class') instance.
+**Returns:** [Defaults class](./Defaults-class 'Defaults class') instance.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
 
 ***
 
-<h3 id='getModel-method'>getModel</h3>
+<h3 id='getSimpleConfigModel-method'>getSimpleConfigModel</h3>
 
-**Description:** Returns config class.
+**Description:** Returns simple config class.
 
 **Usage:**
 
 ```
-.getModel(options)
-``` 
+.getSimpleConfigModel()
+```
 
-**Arguments:**
-* **options** - _type: object._
-    * **isService** - _type: boolean. Default: false._
+**Returns:** [Config](./Config-class 'Config class') class.
 
-**Returns:** [Config](./Config-class 'Config class') or [ServiceConfig](./ServiceConfig-class 'ServiceConfig class') class.
+**[↑ To navigation](#navigation '↑ To navigation')**
+
+***
+
+<h3 id='getServiceConfigModel-method'>getServiceConfigModel</h3>
+
+**Description:** Returns simple config class.
+
+**Usage:**
+
+```
+.getServiceConfigModel()
+```
+
+**Returns:** [ServiceConfig](./ServiceConfig-class 'ServiceConfig class') class.
 
 **[↑ To navigation](#navigation '↑ To navigation')**
