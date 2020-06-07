@@ -67,6 +67,8 @@ new WebpackLoader();
 <h2 id='examples'>Examples</h2>
 
 ```js
+import WebpackLoader from 'webpack-loader';
+
 const workspace = process.cwd();
 const wl = new WebpackLoader();
 
@@ -78,7 +80,7 @@ wl.makeNewConfig({
       output: {
         filename: 'production.js',
         path: `${workspace}/dist/`
-      }
+      }    
     }
   }
 });
@@ -101,7 +103,10 @@ wl.makeNewConfig({
   }
 });
 
-wl.start({ configs: ['major, minor'], serviceConfigs: ['devServer'] })
+wl.start({
+  configs: ['major, minor'],
+  serviceConfig: ['devServer']
+});
 ```
 
 **[↑ To navigation](#navigation '↑ To navigation')** 
